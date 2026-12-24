@@ -15,6 +15,10 @@ GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys St
 3. Une roue tire l'ordre de passage. Chacun fonde sa capitale sur une province libre.
 4. À chaque tour, on dépense son Moral des Troupes pour s'étendre, attaquer ou bâtir, jusqu'à la victoire.
 
+Une partie de test en accéléré, un instantané par tour, telle que le jeu l'exporte en fin de partie :
+
+<p align="center"><img src="assets/timelapse.gif" alt="Timelapse d'une partie à trois pays : de trois capitales au tour 0 jusqu'à la fin de la guerre" width="600"></p>
+
 <p align="center">
   <img src="assets/partie-telephone.png" alt="Vue d'un joueur sur téléphone : la carte et les actions du tour" width="260">
   &nbsp;
@@ -33,6 +37,17 @@ GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys St
 - **Un palmarès** en fin de partie : Tantale, Blitzkrieg, Phénix, Judas, Panthéon et bien d'autres distinctions.
 
 <p align="center"><img src="assets/salon.png" alt="Le salon avant la partie : la carte détaillée, le code du salon et le mode chaos" width="800"></p>
+
+## Comment gagner
+
+La guerre peut finir de quatre façons. Quand aucun pays ne gagne d'un coup, les points décident : provinces tenues à la fin, moyenne sur la partie, capitales détruites, capitulations reçues, survie, et le Panthéon pour le pays le plus décoré. Les cartes ci-dessous sont des exemples reconstitués à partir d'une partie de test.
+
+| | |
+|:---:|:---:|
+| **Hégémonie** : un pays tient 60 % des provinces habitables. | **Décimation** : tous les autres pays sont tombés. |
+| <img src="assets/fin-hegemony.png" alt="Fin par hégémonie : un pays rouge couvre l'essentiel de l'Europe" width="400"> | <img src="assets/fin-decimation.png" alt="Fin par décimation : toute la carte est rouge" width="400"> |
+| **Armistice** : l'hôte arrête la guerre, ou toutes les nations signent la paix au Palais du Soucieux. Les points décident. | **Anéantissement** : plus aucun pays debout, la guerre nucléaire a tout rasé. Les points décident. |
+| <img src="assets/fin-armistice.png" alt="Fin par armistice : trois pays se partagent encore la carte" width="400"> | <img src="assets/fin-annihilation.png" alt="Fin par anéantissement : des zones nucléaires grises et des terres vides" width="400"> |
 
 ## Les règles
 
