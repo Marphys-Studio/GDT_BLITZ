@@ -12,7 +12,7 @@ La version rapide de la guerre de territoires, jouée sur téléphone sur une ca
 
 **Règle 1-4 :** Capturer coûte 1 point de moral et lance un combat contre une province ennemie voisine.
 
-**Règle 1-5 :** On ne s'étend et on n'attaque qu'à partir du bloc de provinces relié à sa capitale. Sans capitale, ni expansion, ni infrastructure.
+**Règle 1-5 :** On ne s'étend et on n'attaque qu'à partir du bloc de provinces relié à sa capitale. Sans capitale, ni expansion, ni infrastructure, et on attaque à partir de son plus grand bloc de provinces.
 
 **Règle 1-6 :** Certaines provinces ne sont reliées que par la mer (Manche, Baltique…). Sur la carte, elles s'affichent en bleu. Une expansion par la mer réussit une fois sur deux, et un débarquement raté consomme quand même le choix.
 
@@ -79,7 +79,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 3-7 :** Chacun ferme la roue sur son écran. Le joueur dont c'est le tour fait avancer la partie en validant.
 
-**Règle 3-8 (Points roulette) :** Le bouton 🎯 montre à tout moment les points de chaque pays et leurs raisons. En touchant une province attaquable, on voit les points exacts des deux camps. Quand un bonus ou un malus durable commence ou se termine, tout le monde est prévenu.
+**Règle 3-8 (Points roulette) :** Le bouton 🎯 montre à tout moment les points de chaque pays et leurs raisons. En touchant une province attaquable, on voit les points exacts des deux camps. Quand un bonus ou un malus durable commence ou se termine, c'est écrit dans le Lore.
 
 ## 4. Lois sur les enclaves
 
@@ -126,11 +126,11 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 - **Révolte :** le joueur en tête perd 1 point de défense ce tour-ci.
 - **Double Tranchant :** une attaque ratée a 50 % de chances de coûter une province à l'attaquant.
 
-**Règle 7-2 (Escalade) :** Tous les 5 tours, chaque probabilité a 30 % de chances de gagner +1 %. À partir du tour 11 (annoncé par « BLITZ ! »), toutes gagnent en plus +3 % par tour, jusqu'à 50 %. À partir du tour 50 (guerre tardive), le plafond du Berserk et des attaques d'insurgés monte de +1 % par tour, jusqu'à 75 % ; les événements mondiaux restent à 50 %.
+**Règle 7-2 (Escalade) :** Tous les 5 tours, les événements mondiaux, les révolutions, les contre-attaques, le Berserk et les attaques des rebelles ont chacun 30 % de chances de gagner +1 %. À partir du tour 11 (annoncé par « BLITZ ! »), ces probabilités gagnent toutes en plus +3 % par tour, jusqu'à 50 %. À partir du tour 50 (guerre tardive), le plafond du Berserk et des attaques d'insurgés monte de +1 % par tour, jusqu'à 75 % ; les événements mondiaux restent à 50 %. Les maladies, la Conférence de Poli et le Palais du Soucieux gardent toujours les mêmes chances.
 
 **Règle 7-2 bis (Mode chaos) :** Option de l'hôte dans le salon. L'horloge des règles part du tour 15 : dès le tour 1, BLITZ, Berserk, révolutions et Palais du Soucieux sont actifs, la bombe tombe au tour 1, les dons de bombes suivent (tour 4, 7…) et la guerre tardive arrive au tour 15.
 
-**Règle 7-3 (Conférence de Poli) :** Une fois par pays et par partie, quand le plus grand pays a au moins 2 fois plus de provinces que le deuxième depuis 2 tours d'affilée, il y a 30 % de chances à chaque tour que les nations se réunissent. Elles se partagent 30 % de son territoire, le plus éloigné de sa capitale (ou de son ancienne capitale s'il l'a perdue). Dans l'ordre des tours, chaque nation choisit une de ces provinces qui touche son territoire, puis la suivante, et ainsi de suite jusqu'à ce que plus personne ne puisse choisir. Les rebelles ne reçoivent rien, et la partie attend la fin du partage. Les provinces que personne ne peut prendre (aucune nation ne les touche) redeviennent des terres libres, et le pays partagé ne peut pas s'étendre pendant 3 tours (celui de la conférence et les 2 suivants), comme après un exode.
+**Règle 7-3 (Conférence de Poli) :** Une fois par pays et par partie, quand le plus grand pays a au moins 2 fois plus de provinces que le deuxième depuis 2 tours d'affilée, il y a 30 % de chances à chaque tour que les nations se réunissent. Elles se partagent 30 % de son territoire, le plus éloigné de sa capitale (ou de son ancienne capitale s'il l'a perdue). Dans l'ordre des tours, chaque nation choisit une de ces provinces qui touche son territoire relié à sa capitale (une enclave ne permet de rien prendre), puis la suivante, et ainsi de suite jusqu'à ce que plus personne ne puisse choisir. Les rebelles ne reçoivent rien, les pays qui ont un pacte avec le pays partagé non plus, et la partie attend la fin du partage. Les provinces que personne ne peut prendre redeviennent des terres libres, et le pays partagé ne peut pas s'étendre pendant 3 tours (celui de la conférence et les 2 suivants), comme après un exode.
 
 ## 8. Lois sur l'ère nucléaire
 
@@ -140,13 +140,13 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 8-3 :** Une bombe est imprécise : 40 % sur la province visée, 40 % à 1 province de là, 20 % à 2 provinces.
 
-**Règle 8-4 :** Un pays ne tient qu'une bombe à la fois, et en reçoit 8 au maximum dans la partie.
+**Règle 8-4 :** Un pays ne tient qu'une bombe à la fois, et en reçoit 8 au maximum dans la partie (sans compter la guerre nucléaire, voir 9-5 bis).
 
 **Règle 8-4 bis :** Une capitale rasée par la bombe d'un joueur compte comme une capitale prise (même bonus de score), et tourne la roue de chute de capitale : sur Occupation, le lanceur choisit les provinces exigées.
 
 **Règle 8-5 (Retombées) :** Une zone bombardée reste grise 5 tours. À partir du 6e, elle perd chaque tour une province de son bord, qui redevient une terre libre. Si un pays est emmuré (plus rien à attaquer ni à prendre), c'est une province qui le touche qui se libère en premier.
 
-**Règle 8-6 (Nuage de gaz) :** Une bombe de joueur sur trois lâche un nuage de gaz. Le lanceur choisit sa direction avec des flèches (s'il finit son tour sans choisir, le vent décide). Le nuage couvre jusqu'à 3 provinces, avance d'une province par tour et disparaît au bout de 4 tours, ou avant s'il arrive à la mer. On ne peut ni attaquer ni soigner une province sous le nuage, ni attaquer depuis elle. Elle garde son propriétaire et reste reliée à sa capitale : le nuage ne crée jamais d'enclave.
+**Règle 8-6 (Nuage de gaz) :** Une bombe de joueur sur trois lâche un nuage de gaz. Le lanceur choisit sa direction avec des flèches et voit le trajet sur la carte avant de valider (s'il finit son tour sans choisir, le vent décide). Le nuage couvre jusqu'à 3 provinces, avance d'une province par tour et disparaît au bout de 4 tours, ou avant s'il arrive à la mer. On ne peut ni attaquer ni soigner une province sous le nuage, ni attaquer depuis elle. Elle garde son propriétaire et reste reliée à sa capitale : le nuage ne crée jamais d'enclave.
 
 ## 9. Lois sur les traités
 
@@ -162,7 +162,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 9-5 bis (Guerre nucléaire) :** Quand plus aucune guerre n'est possible (plus de terre libre, tous les fronts couverts par des pactes ou coupés par des zones nucléaires), les pays sont convoqués d'office au Palais du Soucieux. Un seul non, et c'est la guerre nucléaire : chaque pays reçoit une bombe à chaque tour, jusqu'à la fin de la partie.
 
-**Règle 9-6 (Capitulation) :** Dès le premier tour, un pays de moins de 10 provinces peut capituler (bouton 🏳), une seule fois par partie, devant un pays de son choix. C'est un pacte imposé de 5 tours, sans refus possible : l'attaquer le brise comme un pacte (Traître, −2). Le vainqueur gagne le bonus de score (voir 10-2). Pendant ces 5 tours, le pays qui a capitulé prend −1 sur ses attaques (s'il n'a déjà plus qu'un point, c'est le défenseur qui gagne +1).
+**Règle 9-6 (Capitulation) :** À partir du tour 3 (ou dès qu'il a perdu sa capitale), un pays de moins de 10 provinces peut capituler (bouton 🏳), une seule fois par partie, devant un autre pays. Tant qu'il tient sa capitale, il faut que cet autre pays ait au moins 2 fois plus de provinces que lui. Sans capitale, il choisit qui il veut. C'est un pacte imposé de 5 tours, sans refus possible : l'attaquer le brise comme un pacte (Traître, −2). Le vainqueur gagne le bonus de score (voir 10-2). Pendant ces 5 tours, le pays qui a capitulé prend −1 sur ses attaques (s'il n'a déjà plus qu'un point, c'est le défenseur qui gagne +1).
 
 ## 10. Lois sur la fin de partie
 
@@ -242,13 +242,13 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 ## 11. Lois sur les maladies
 
-Une seule maladie arrive par partie, la Bobinite ou la Marcolite, tirée au sort (une chance sur deux). L'hôte peut en lancer d'autres depuis la Régie, autant de fois qu'il veut.
+Une partie a une maladie au plus, la Bobinite ou la Marcolite, tirée au sort (une chance sur deux). Comme elle n'a que 5 % de chances d'arriver à chaque tour, il peut aussi n'y en avoir aucune. L'hôte peut en lancer d'autres depuis la Régie, autant de fois qu'il veut.
 
 **La Bobinite** touche des provinces.
 
 **Règle 11-1 :** À partir du tour 5, une épidémie peut se déclarer : 5 % de chances à chaque tour, une seule fois par partie. Elle commence dans 3 provinces (4 sur la petite carte), et tout le monde est prévenu. Sur la carte, les provinces malades sont orange avec des points rouges.
 
-**Règle 11-2 (Contagion) :** À chaque tour, chaque province malade a 20 % de chances (25 % sur la petite carte) de contaminer une voisine, dans n'importe quel pays. Il n'y a pas de limite, et la maladie ne part jamais seule. Les terres libres ne tombent pas malades.
+**Règle 11-2 (Contagion) :** À chaque tour, chaque province malade a 20 % de chances (25 % sur la petite carte) de contaminer une voisine, dans n'importe quel pays. Il n'y a pas de limite, et la maladie ne part jamais seule. Les terres libres ne tombent pas malades, et une province malade qui redevient libre est guérie.
 
 **Règle 11-3 (Soigner) :** Pour 1 point de moral, on affronte la maladie à la roue dans une de ses provinces malades. Si on gagne, la province est guérie et protégée pendant 3 tours. Si on rate, une de ses provinces voisines est contaminée une fois sur deux.
 
@@ -256,7 +256,7 @@ Une seule maladie arrive par partie, la Bobinite ou la Marcolite, tirée au sort
 
 **Règle 11-5 (Attaquer) :** Prendre une province malade ne la guérit pas. Rater l'attaque contamine une de ses provinces voisines une fois sur deux.
 
-**Règle 11-6 (Éradication) :** Quand la dernière province malade est guérie (ou rasée par une bombe), la maladie disparaît pour de bon. Chaque pays qui a soigné au moins une province gagne +1 à la roue pendant 3 tours.
+**Règle 11-6 (Éradication) :** Quand la dernière province malade est guérie, rasée par une bombe ou redevenue libre, la maladie disparaît pour de bon. Chaque pays qui a soigné au moins une province gagne +1 à la roue pendant 3 tours.
 
 **La Marcolite** touche un pays entier.
 
@@ -264,7 +264,7 @@ Une seule maladie arrive par partie, la Bobinite ou la Marcolite, tirée au sort
 
 **Règle 11-8 (Fièvre) :** Le dé d'expansion du pays malade perd 1, puis 2 à partir du 3e tour de maladie. Il donne toujours au moins 1 province. Dans le grand froid (capitale en Scandinavie, en Islande, en Écosse, en Estonie, en Lettonie ou juste à côté), il ne perd jamais plus de 1.
 
-**Règle 11-9 (Ports fermés) :** Un pays malade ne peut ni s'étendre, ni attaquer, ni s'exiler par la mer. On peut toujours l'attaquer par la mer.
+**Règle 11-9 (Ports fermés) :** Un pays malade ne peut ni s'étendre, ni attaquer, ni s'exiler par la mer. On peut toujours l'attaquer par la mer. S'il n'a plus aucune terre libre à prendre ni aucun pays à attaquer par la mer, la maladie lui donne à la place −1 à la roue sur ses attaques.
 
 **Règle 11-10 (Commerce) :** À chaque tour, un pays malade a 30 % de chances de la passer à chaque pays avec qui il a un pacte.
 

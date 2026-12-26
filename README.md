@@ -24,7 +24,7 @@ Une partie de test en accéléré, un instantané par tour, telle que le jeu l'e
   &nbsp;
   <img src="assets/points-roulette.png" alt="Points roulette : les points et les bonus de chaque pays, avant de choisir une cible" width="260">
   &nbsp;
-  <img src="assets/evenement-et-lore.png" alt="Une épidémie se déclare, et un message d'un autre pays arrive dans le Lore" width="260">
+  <img src="assets/evenement.png" alt="La Bobinite se déclare : l'annonce avec son image, et les provinces malades en orange sur la carte" width="260">
 </p>
 
 ## Ce qu'on y trouve
@@ -33,15 +33,21 @@ Une partie de test en accéléré, un instantané par tour, telle que le jeu l'e
 - **La chute des capitales** : une roue décide si le pays vaincu se rend et cède une partie de son territoire. Plus une capitale tombe souvent, plus le pays est prêt à céder.
 - **Des événements mondiaux** : Âge d'Or, Guerre Totale, Crise Diplomatique, révoltes et révolutions.
 - **Des maladies** : la Bobinite gagne les provinces de proche en proche, et l'on se soigne entre alliés. La Marcolite arrive par bateau, affaiblit tout un pays et passe par les pactes, jusqu'à la quarantaine.
+
+  <img src="assets/bobinite.png" alt="La Bobinite : une tête orange à lunettes, encadrée de rouge" width="90"> &nbsp; <img src="assets/marcolite.png" alt="La Marcolite : une carte des routes commerciales de l'Atlantique" width="90">
+
 - **L'ère nucléaire** : des bombes imprécises, des zones inhabitables qui se résorbent avec le temps, et des nuages de gaz que le vent pousse sur la carte.
 - **La diplomatie** : pactes d'armistice, trahisons, capitulation, et le Palais du Soucieux où l'on vote la paix.
 - **Le Lore**, un salon de discussion où les pays écrivent l'histoire de la guerre pendant la partie.
 - **Le mode chaos** : tous les événements dès le premier tour.
-- **Un palmarès** en fin de partie : 50 distinctions, la moitié sérieuses, la moitié pour rire.
+- **Un palmarès** en fin de partie : 50 distinctions, la moitié sérieuses, la moitié pour rire. La plus difficile de chaque pays s'affiche en premier.
+- **Le film et la carte de la guerre** : un timelapse à exporter en vidéo, avec les maladies et les nuages de gaz, et une carte des provinces qui ont le plus changé de mains.
 - **Un classement général** : victoires, points et records de toutes les parties, avec un pseudo protégé par un code.
 - **Des conseils aux nouveaux joueurs**, affichés une seule fois, au moment où ils servent.
 
 <p align="center"><img src="assets/salon.png" alt="Le salon avant la partie : la carte détaillée, le code du salon, le QR code et le mode chaos" width="800"></p>
+
+<p align="center"><img src="assets/heatmap.png" alt="Carte de fin de partie : du jaune au noir, le nombre de fois où chaque province a changé de mains" width="600"></p>
 
 ## Comment gagner
 
