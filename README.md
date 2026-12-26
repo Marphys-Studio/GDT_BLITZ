@@ -4,16 +4,16 @@
 
 **La guerre de territoires en version rapide, jouée entre amis sur une carte de l'Europe.**
 
-GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys Studio. Un PC sert de table de jeu : il affiche la carte et arbitre la partie, sans jouer. Chaque joueur prend son téléphone, rejoint le salon avec un code et dirige son pays depuis le navigateur. Il n'y a rien à installer.
+GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys Studio. Un PC sert de table de jeu : il affiche la carte et arbitre la partie, sans jouer. Chaque joueur prend son téléphone, scanne un QR code et dirige son pays depuis le navigateur. Il n'y a rien à installer.
 
-<p align="center"><img src="assets/partie-hote.png" alt="Écran de l'hôte en pleine partie : la carte de l'Europe partagée entre trois pays, la liste des joueurs et la régie" width="800"></p>
+<p align="center"><img src="assets/partie-hote.png" alt="Écran de l'hôte en pleine partie : la carte de l'Europe partagée entre quatre pays, des provinces malades, un nuage de gaz, la liste des joueurs et la régie" width="800"></p>
 
 ## Une partie
 
 1. L'hôte ouvre un salon et choisit la carte : classique (102 régions) ou détaillée (312 régions).
-2. Les joueurs rejoignent avec le code ou le lien, choisissent leur nom de pays, leur couleur et leur avatar.
+2. Les joueurs rejoignent avec le QR code, le lien ou le code du salon, choisissent leur nom de pays, leur couleur et leur avatar.
 3. Une roue tire l'ordre de passage. Chacun fonde sa capitale sur une province libre.
-4. À chaque tour, on dépense son Moral des Troupes pour s'étendre, attaquer ou bâtir, jusqu'à la victoire.
+4. À chaque tour, on dépense ses points de moral pour s'étendre, attaquer, bâtir ou soigner, jusqu'à la victoire.
 
 Une partie de test en accéléré, un instantané par tour, telle que le jeu l'exporte en fin de partie :
 
@@ -22,21 +22,26 @@ Une partie de test en accéléré, un instantané par tour, telle que le jeu l'e
 <p align="center">
   <img src="assets/partie-telephone.png" alt="Vue d'un joueur sur téléphone : la carte et les actions du tour" width="260">
   &nbsp;
-  <img src="assets/evenement-et-lore.png" alt="Un événement mondial et une notification du Lore sur téléphone" width="260">
+  <img src="assets/points-roulette.png" alt="Points roulette : les points et les bonus de chaque pays, avant de choisir une cible" width="260">
+  &nbsp;
+  <img src="assets/evenement-et-lore.png" alt="Une épidémie se déclare, et un message d'un autre pays arrive dans le Lore" width="260">
 </p>
 
 ## Ce qu'on y trouve
 
-- **Des combats à la roulette**, une part par point de chaque camp, avec infrastructures militaires, percées et contre-attaques.
+- **Des combats à la roulette**, une part par point de chaque camp, avec infrastructures militaires, percées et contre-attaques. « Points roulette » montre ses chances avant d'attaquer.
 - **La chute des capitales** : une roue décide si le pays vaincu se rend et cède une partie de son territoire. Plus une capitale tombe souvent, plus le pays est prêt à céder.
 - **Des événements mondiaux** : Âge d'Or, Guerre Totale, Crise Diplomatique, révoltes et révolutions.
-- **L'ère nucléaire** : des bombes imprécises, des zones inhabitables qui se résorbent avec le temps.
+- **Des maladies** : la Bobinite gagne les provinces de proche en proche, et l'on se soigne entre alliés. La Marcolite arrive par bateau, affaiblit tout un pays et passe par les pactes, jusqu'à la quarantaine.
+- **L'ère nucléaire** : des bombes imprécises, des zones inhabitables qui se résorbent avec le temps, et des nuages de gaz que le vent pousse sur la carte.
 - **La diplomatie** : pactes d'armistice, trahisons, capitulation, et le Palais du Soucieux où l'on vote la paix.
 - **Le Lore**, un salon de discussion où les pays écrivent l'histoire de la guerre pendant la partie.
 - **Le mode chaos** : tous les événements dès le premier tour.
-- **Un palmarès** en fin de partie : Tantale, Blitzkrieg, Phénix, Judas, Panthéon et bien d'autres distinctions.
+- **Un palmarès** en fin de partie : 50 distinctions, la moitié sérieuses, la moitié pour rire.
+- **Un classement général** : victoires, points et records de toutes les parties, avec un pseudo protégé par un code.
+- **Des conseils aux nouveaux joueurs**, affichés une seule fois, au moment où ils servent.
 
-<p align="center"><img src="assets/salon.png" alt="Le salon avant la partie : la carte détaillée, le code du salon et le mode chaos" width="800"></p>
+<p align="center"><img src="assets/salon.png" alt="Le salon avant la partie : la carte détaillée, le code du salon, le QR code et le mode chaos" width="800"></p>
 
 ## Comment gagner
 

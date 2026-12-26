@@ -1,4 +1,4 @@
-# Règles de la guerre de territoires : Blitz (Édition du 23 Décembre 2026)
+# Règles de la guerre de territoires : Blitz (Édition du 26 Décembre 2026)
 
 La version rapide de la guerre de territoires, jouée sur téléphone sur une carte de l'Europe. L'hôte (le PC) fait tourner la partie et arbitre, il ne joue pas.
 
@@ -6,11 +6,11 @@ La version rapide de la guerre de territoires, jouée sur téléphone sur une ca
 
 **Règle 1-1 :** Au tour 0, une roue tire l'ordre de passage. Chaque joueur, à son tour, fonde sa capitale sur une province libre, avec confirmation. C'est définitif.
 
-**Règle 1-2 :** À chaque tour, chaque pays dispose de 2 points de *Moral des Troupes* (MDT), ou d'un seul s'il commence son tour sans capitale.
+**Règle 1-2 :** À chaque tour, chaque pays dispose de 2 *points de moral* (le Moral des Troupes), ou d'un seul s'il commence son tour sans capitale.
 
-**Règle 1-3 :** S'étendre coûte 1 MDT, une seule fois par tour. Un dé de 1 à 6 donne le nombre de provinces blanches voisines à prendre.
+**Règle 1-3 :** S'étendre coûte 1 point de moral, une seule fois par tour. Un dé de 1 à 6 donne le nombre de provinces blanches voisines à prendre.
 
-**Règle 1-4 :** Capturer coûte 1 MDT et lance un combat contre une province ennemie voisine.
+**Règle 1-4 :** Capturer coûte 1 point de moral et lance un combat contre une province ennemie voisine.
 
 **Règle 1-5 :** On ne s'étend et on n'attaque qu'à partir du bloc de provinces relié à sa capitale. Sans capitale, ni expansion, ni infrastructure.
 
@@ -48,18 +48,25 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 - −1 sans capitale, −2 si on aurait pu la replacer et qu'on ne l'a pas fait.
 - −1 pendant 3 tours après avoir déplacé sa capitale.
 - −1 pendant qu'une révolution est en cours chez soi.
+- −2 pendant 3 tours après avoir trahi un pacte (voir 9-3).
+- +1 *Parole tenue*, pendant 2 tours, quand un pacte va jusqu'au bout sans trahison. Il ne compte pas contre l'ancien allié, il est perdu si on l'attaque pendant ce temps, et on ne le gagne qu'une fois par allié et par partie. Un pacte imposé par une capitulation ne le donne pas.
+- +1 *Ordre rétabli*, pendant 2 tours, quand on reprend sa dernière province aux rebelles.
+- +1 *Coalition*, contre le plus grand pays, s'il a au moins 2 fois plus de provinces que soi.
+- +1 *Vaccin* et +1 *Éradication* (voir 11-4 et 11-6).
 
 *Pour l'attaquant :*
 - +1 si 2 provinces ou plus touchent la cible (attaque préparée).
 - +1 par infrastructure voisine de la cible.
 - +1 si sa capitale est voisine de la cible (elle soutient comme une infrastructure, et ça se cumule avec une infrastructure posée dessus).
 - −1 pour un débarquement (attaque par la mer).
+- −1 si toutes ses provinces au contact de la cible ont la Bobinite.
 
 *Pour le défenseur :*
 - +2 si la cible est sa capitale.
 - +1 si la cible est voisine de sa capitale.
 - +1 par infrastructure sur la cible ou voisine.
 - −1 si la cible est en enclave.
+- −1 si la cible a la Bobinite.
 - −1 pendant une Révolte, s'il est visé.
 
 **Règle 3-3 (Ravitaillement) :** Pour les pays de 5 provinces ou plus, une province doit avoir au moins 2 provinces à soi autour d'elle (par la terre). Une cible isolée se défend avec −1, et une attaque lancée seulement depuis des provinces isolées prend −1.
@@ -71,6 +78,8 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 **Règle 3-6 (Berserk) :** Après le tour 10, une attaque gagnée peut devenir Berserk : l'attaquant prend 2 à 4 provinces de plus le long de son territoire (3 à 6 à partir du tour 50).
 
 **Règle 3-7 :** Chacun ferme la roue sur son écran. Le joueur dont c'est le tour fait avancer la partie en validant.
+
+**Règle 3-8 (Points roulette) :** Le bouton 🎯 montre à tout moment les points de chaque pays et leurs raisons. En touchant une province attaquable, on voit les points exacts des deux camps. Quand un bonus ou un malus durable commence ou se termine, tout le monde est prévenu.
 
 ## 4. Lois sur les enclaves
 
@@ -87,7 +96,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 **Règle 5-2 :** Celui qui prend une capitale gagne le bonus de score (voir 10-2) et +1 PR pendant 2 tours.
 
 **Règle 5-3 :** Quand une capitale tombe, une roue décide de la suite :
-- **Occupation (3 chances sur 9, +1 pour chaque chute déjà subie par cette capitale, 6 sur 9 au plus ; toujours 3 contre les rebelles) :** l'occupant exige 10 % du territoire du vaincu et choisit lui-même les provinces sur le front : celles du vaincu qui touchent son territoire, les plus proches de la capitale tombée et des provinces déjà prises, le front avançant à chaque choix. Il doit les prendre avant toute autre action, et celles qu'il ne prend pas avant la fin de son tour sont perdues. S'il ne touche aucune province du vaincu (une bombe lancée de loin), c'est un **exode** : ces provinces redeviennent des terres libres, et le vaincu ne peut pas s'étendre pendant 2 tours.
+- **Occupation (3 chances sur 9, +1 pour chaque chute déjà subie par cette capitale, 6 sur 9 au plus ; toujours 3 contre les rebelles) :** l'occupant exige 10 % du territoire du vaincu et choisit lui-même les provinces sur le front : celles du vaincu qui touchent son territoire, les plus proches de la capitale tombée et des provinces déjà prises, le front avançant à chaque choix. Il doit les prendre avant toute autre action, et celles qu'il ne prend pas avant la fin de son tour sont perdues. S'il ne touche aucune province du vaincu (une bombe lancée de loin), c'est un **exode** : ces provinces redeviennent des terres libres, et le vaincu ne peut pas s'étendre ce tour-ci ni les 2 suivants.
 - **Le pays ne se rend pas ! (les autres parts de la roue) :** la capitale est seulement détruite, et le pays doit la replacer.
 
 **Règle 5-4 :** Au premier tour après la chute de sa capitale, un pays en replace une gratuitement, sans perdre d'action.
@@ -102,7 +111,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 6-2 :** Un bloc rebelle de 3 provinces ou plus fonde sa propre capitale.
 
-**Règle 6-3 :** Les provinces rebelles ne reviennent jamais au pays contre lequel elles se sont soulevées.
+**Règle 6-3 :** On reprend ses provinces rebelles en les attaquant. Quand une enclave rebelle tombe d'elle-même, elle ne revient jamais au pays contre lequel elle s'est soulevée.
 
 **Règle 6-4 :** Au début de chaque tour du pays touché, ses insurgés ont 30 % de chances d'attaquer une de ses provinces.
 
@@ -111,7 +120,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 ## 7. Lois sur les événements mondiaux
 
 **Règle 7-1 :** À chaque tour, chaque événement a 10 % de chances d'arriver :
-- **Âge d'Or :** tout le monde a +1 MDT ce tour-ci.
+- **Âge d'Or :** tout le monde a 1 point de moral en plus ce tour-ci.
 - **Guerre Totale :** une attaque gratuite en plus pour chacun ce tour-ci.
 - **Crise Diplomatique :** impossible de construire une infrastructure ce tour-ci.
 - **Révolte :** le joueur en tête perd 1 point de défense ce tour-ci.
@@ -121,7 +130,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 7-2 bis (Mode chaos) :** Option de l'hôte dans le salon. L'horloge des règles part du tour 15 : dès le tour 1, BLITZ, Berserk, révolutions et Palais du Soucieux sont actifs, la bombe tombe au tour 1, les dons de bombes suivent (tour 4, 7…) et la guerre tardive arrive au tour 15.
 
-**Règle 7-3 (Conférence de Poli) :** Une fois par pays et par partie, quand le plus grand pays a au moins 2 fois plus de provinces que le deuxième depuis 2 tours d'affilée, il y a 30 % de chances à chaque tour que les nations se réunissent. Elles se partagent 30 % de son territoire, le plus éloigné de sa capitale (ou de son ancienne capitale s'il l'a perdue). Dans l'ordre des tours, chaque nation choisit une de ces provinces qui touche son territoire, puis la suivante, et ainsi de suite jusqu'à ce que plus personne ne puisse choisir. Les rebelles ne reçoivent rien, et la partie attend la fin du partage. Les provinces que personne ne peut prendre (aucune nation ne les touche) redeviennent des terres libres, et le pays partagé ne peut pas s'étendre pendant 2 tours, comme après un exode.
+**Règle 7-3 (Conférence de Poli) :** Une fois par pays et par partie, quand le plus grand pays a au moins 2 fois plus de provinces que le deuxième depuis 2 tours d'affilée, il y a 30 % de chances à chaque tour que les nations se réunissent. Elles se partagent 30 % de son territoire, le plus éloigné de sa capitale (ou de son ancienne capitale s'il l'a perdue). Dans l'ordre des tours, chaque nation choisit une de ces provinces qui touche son territoire, puis la suivante, et ainsi de suite jusqu'à ce que plus personne ne puisse choisir. Les rebelles ne reçoivent rien, et la partie attend la fin du partage. Les provinces que personne ne peut prendre (aucune nation ne les touche) redeviennent des terres libres, et le pays partagé ne peut pas s'étendre pendant 3 tours (celui de la conférence et les 2 suivants), comme après un exode.
 
 ## 8. Lois sur l'ère nucléaire
 
@@ -137,6 +146,8 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 8-5 (Retombées) :** Une zone bombardée reste grise 5 tours. À partir du 6e, elle perd chaque tour une province de son bord, qui redevient une terre libre. Si un pays est emmuré (plus rien à attaquer ni à prendre), c'est une province qui le touche qui se libère en premier.
 
+**Règle 8-6 (Nuage de gaz) :** Une bombe de joueur sur trois lâche un nuage de gaz. Le lanceur choisit sa direction avec des flèches (s'il finit son tour sans choisir, le vent décide). Le nuage couvre jusqu'à 3 provinces, avance d'une province par tour et disparaît au bout de 4 tours, ou avant s'il arrive à la mer. On ne peut ni attaquer ni soigner une province sous le nuage, ni attaquer depuis elle. Elle garde son propriétaire et reste reliée à sa capitale : le nuage ne crée jamais d'enclave.
+
 ## 9. Lois sur les traités
 
 **Règle 9-1 :** Un pays peut proposer gratuitement, à tout moment, un pacte d'armistice à un autre pays. L'autre pays l'accepte ou le refuse.
@@ -147,7 +158,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 9-4 :** Un Berserk ne prend jamais de provinces au partenaire d'un pacte.
 
-**Règle 9-5 (Palais du Soucieux) :** À partir du tour 10, quand au moins la moitié des pays ont un pacte en cours, il y a 25 % de chances à chaque tour qu'ils soient tous convoqués au Palais du Soucieux pour voter l'armistice. S'ils votent tous oui, la guerre se termine par un armistice et les points décident. Un seul non, et la guerre continue, et il n'y a pas de nouveau Palais pendant 5 tours.
+**Règle 9-5 (Palais du Soucieux) :** À partir du tour 10, quand au moins la moitié des pays ont un pacte en cours, il y a 25 % de chances à chaque tour qu'ils soient tous convoqués au Palais du Soucieux pour voter l'armistice. S'ils votent tous oui, la guerre se termine par un armistice et les points décident. Un seul non, et la guerre continue, et il n'y a pas de nouveau Palais pendant 5 tours. Un pays qui a voté peut presser les autres une fois.
 
 **Règle 9-5 bis (Guerre nucléaire) :** Quand plus aucune guerre n'est possible (plus de terre libre, tous les fronts couverts par des pactes ou coupés par des zones nucléaires), les pays sont convoqués d'office au Palais du Soucieux. Un seul non, et c'est la guerre nucléaire : chaque pays reçoit une bombe à chaque tour, jusqu'à la fin de la partie.
 
@@ -158,12 +169,103 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 **Règle 10-1 :** La guerre se termine de l'une de ces façons :
 - **Victoire par hégémonie :** un pays tient 60 % des provinces habitables.
 - **Victoire par décimation :** il ne reste qu'un pays debout (un pays tombé ne revient jamais).
-- **Victoire aux points :** la limite de tours choisie par l'hôte est atteinte.
 - **Armistice :** l'hôte met fin à la guerre, les nations votent l'armistice au Palais du Soucieux. Les points décident.
 - **Anéantissement :** plus aucun pays debout, et les points décident.
 
 **Règle 10-2 :** Le score : 2 points par province tenue à la fin, + sa moyenne de provinces sur toute la partie, un bonus par capitale ennemie détruite (par les armes ou par une bombe), par pays qui a capitulé devant lui, et s'il est encore debout, et un malus par pacte trahi. Le bonus vaut 5 % du nombre de provinces de la carte, le malus 3 % : 5 et 3 points sur la carte standard (102 provinces), 16 et 9 sur la grande (312). Le plus grand empire de la partie (le plus de provinces tenues à un moment) reçoit un titre, sans points.
 
-**Règle 10-3 (Palmarès) :** En fin de partie, des distinctions récompensent le meilleur de chaque catégorie (tous les ex aequo) : 🏆 le plus grand empire, 🗡️ Tantale (capitales détruites), 🏳 le Faiseur de paix (capitulations reçues), ⚔️ Conquérant (provinces prises), ⚡ Blitzkrieg (provinces prises en un tour), 🐦‍🔥 Phénix (provinces regagnées après une chute), 🪨 le Roc (tours sans perdre une province), 🛡 Rempart (attaques repoussées), ☢ Tartvs III (bombes lancées), 🧱 Bâtisseur (infrastructures), 🌊 Amiral (attaques par la mer), 🕊 la Colombe (pactes signés, jamais trahis), et pour rire 🐍 Judas (pactes trahis), 🎲 Maudit des dés (attaques ratées), 🪶 Icare (provinces perdues depuis son sommet), 🔥 Politique de la terre brûlée (ses propres provinces rasées par ses propres bombes). Le pays qui a le plus de distinctions, sans compter les quatre dernières, entre au 🏛 Panthéon et gagne le bonus de score.
+**Règle 10-3 (Palmarès) :** En fin de partie, des distinctions récompensent le meilleur de chaque catégorie (tous les ex aequo). Personne ne l'a fait : elle n'est pas donnée. Chacune a son nom, à découvrir en jeu. Le pays qui a le plus de distinctions sérieuses entre au 🏛 Panthéon et gagne le bonus de score.
+
+**Les 25 distinctions sérieuses**
+
+| | Condition |
+|---|---|
+| 🏆 | avoir eu le plus de provinces à un moment de la partie |
+| 🗡️ | détruire le plus de capitales |
+| 🏳 | recevoir le plus de capitulations |
+| ⚔️ | prendre le plus de provinces au combat |
+| ⚡ | prendre le plus de provinces en un seul tour |
+| 🐦‍🔥 | regagner le plus de provinces après une chute |
+| 🪨 | passer le plus de tours sans perdre une province |
+| 🛡 | repousser le plus d'attaques |
+| ☢ | lancer le plus de bombes |
+| 🧱 | construire le plus d'infrastructures |
+| 🌊 | lancer le plus d'attaques par la mer |
+| 🕊 | signer le plus de pactes, sans jamais trahir |
+| 🗿 | attaquer le plus de fois le même pays |
+| 🪳 | perdre le plus de fois sa capitale, et être encore debout à la fin |
+| 🇯🇲 | prendre le plus de provinces aux rebelles |
+| 🤺 | gagner le plus d'attaques d'affilée |
+| ⚰️ | être attaqué par le plus de pays différents, et être encore debout à la fin |
+| 🌾 | passer le plus de tours avec 5 provinces ou moins (à partir du tour 6), et être encore debout à la fin |
+| 🦙 | gagner l'attaque avec le plus de points sur la roue |
+| 🦫 | garder la même capitale le plus longtemps |
+| 🦘 | gagner l'attaque la plus improbable (moins d'une chance sur deux) |
+| 💥 | réussir le plus de percées |
+| 🪓 | prendre le plus de provinces en Berserk |
+| ⛵ | réussir le plus de débarquements sur des terres libres |
+| 🧨 | gagner le plus de provinces en contre-attaque |
+
+**Les 25 distinctions pour rire** (elles ne rapportent rien)
+
+| | Condition |
+|---|---|
+| 🐍 | trahir le plus de pactes |
+| 🍽️ | refuser le plus de pactes et d'armistices |
+| 🪕 | déplacer le plus souvent sa capitale |
+| 🛍️ | se faire prendre le plus de provinces par les autres |
+| 🧀 | perdre le plus de provinces enclavées |
+| 🐊 | rater le plus de débarquements |
+| 🏚️ | perdre le plus d'infrastructures |
+| 🦖 | écrire le plus de messages dans le Lore |
+| 🐶 | avoir la plus grande part de son pays aux mains des rebelles, au pire moment |
+| 🎲 | rater le plus d'attaques |
+| 🏰 | avoir perdu le plus de provinces entre son sommet et la fin |
+| 🔥 | raser le plus de ses propres provinces avec ses bombes |
+| 🎡 | rater l'attaque la plus facile (plus d'une chance sur deux) |
+| ⏳ | mettre le plus de temps à jouer |
+| 🏔️ | proposer le plus de pactes |
+| 🙅 | se faire refuser le plus de pactes |
+| 🥊 | subir le plus d'attaques |
+| 🐧 | passer le plus de tours sans rien faire |
+| 🐌 | faire le plus de 1 au dé d'expansion |
+| 🪵 | gagner le plus d'attaques par la mer |
+| 🧑‍🦯 | envoyer le plus de bombes à côté de la cible |
+| 👻 | subir le moins d'attaques, et être encore debout à la fin |
+| 🚪 | tomber le premier |
+| 🗳️ | finir deuxième |
+| ✊ | subir le plus de révolutions |
+
+**La distinction spéciale :** ✨ Traité de la Divinité, pour 25 distinctions sérieuses obtenues en tout, sur toutes ses parties comptées au classement général. Il faut un pseudo protégé par un code.
 
 **Règle 10-4 (Abandon) :** Un joueur peut abandonner à tout moment (bouton 🏳, sauf pendant un combat). Son pays disparaît : ses provinces sont partagées entre ses voisins, chacune au plus proche, et celles qui ne touchent personne redeviennent des terres libres. Ses pactes prennent fin. Personne ne marque sa capitale. Il garde ses points passés, sans bonus de survie.
+
+## 11. Lois sur les maladies
+
+Une seule maladie arrive par partie, la Bobinite ou la Marcolite, tirée au sort (une chance sur deux). L'hôte peut en lancer d'autres depuis la Régie, autant de fois qu'il veut.
+
+**La Bobinite** touche des provinces.
+
+**Règle 11-1 :** À partir du tour 5, une épidémie peut se déclarer : 5 % de chances à chaque tour, une seule fois par partie. Elle commence dans 3 provinces (4 sur la petite carte), et tout le monde est prévenu. Sur la carte, les provinces malades sont orange avec des points rouges.
+
+**Règle 11-2 (Contagion) :** À chaque tour, chaque province malade a 20 % de chances (25 % sur la petite carte) de contaminer une voisine, dans n'importe quel pays. Il n'y a pas de limite, et la maladie ne part jamais seule. Les terres libres ne tombent pas malades.
+
+**Règle 11-3 (Soigner) :** Pour 1 point de moral, on affronte la maladie à la roue dans une de ses provinces malades. Si on gagne, la province est guérie et protégée pendant 3 tours. Si on rate, une de ses provinces voisines est contaminée une fois sur deux.
+
+**Règle 11-4 (S'entraider) :** On peut soigner la province malade d'un pays avec qui on a un pacte, si elle touche son territoire. Elle reste à lui, et les deux pays gagnent le *Vaccin* : +1 à la roue pendant 2 tours. Soigner sa propre province le donne aussi.
+
+**Règle 11-5 (Attaquer) :** Prendre une province malade ne la guérit pas. Rater l'attaque contamine une de ses provinces voisines une fois sur deux.
+
+**Règle 11-6 (Éradication) :** Quand la dernière province malade est guérie (ou rasée par une bombe), la maladie disparaît pour de bon. Chaque pays qui a soigné au moins une province gagne +1 à la roue pendant 3 tours.
+
+**La Marcolite** touche un pays entier.
+
+**Règle 11-7 :** À partir du tour 8, elle peut arriver par bateau dans un pays qui a un port (une province reliée par la mer) : 5 % de chances à chaque tour, une seule fois par partie.
+
+**Règle 11-8 (Fièvre) :** Le dé d'expansion du pays malade perd 1, puis 2 à partir du 3e tour de maladie. Il donne toujours au moins 1 province. Dans le grand froid (capitale en Scandinavie, en Islande, en Écosse, en Estonie, en Lettonie ou juste à côté), il ne perd jamais plus de 1.
+
+**Règle 11-9 (Ports fermés) :** Un pays malade ne peut ni s'étendre, ni attaquer, ni s'exiler par la mer. On peut toujours l'attaquer par la mer.
+
+**Règle 11-10 (Commerce) :** À chaque tour, un pays malade a 30 % de chances de la passer à chaque pays avec qui il a un pacte.
+
+**Règle 11-11 (Quarantaine) :** Un pays malade qui ne joue pas pendant 2 de ses tours d'affilée (il touche seulement « Fin du tour ») est guéri, et protégé pendant 5 tours. Il peut quand même écrire dans le Lore et répondre aux pactes.
