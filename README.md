@@ -15,9 +15,9 @@ GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys St
 3. Une roue tire l'ordre de passage. Chacun fonde sa capitale sur une province libre.
 4. À chaque tour, on dépense ses points de moral pour s'étendre, attaquer, bâtir ou soigner, jusqu'à la victoire.
 
-Une partie de test en accéléré, un instantané par tour, telle que le jeu l'exporte en fin de partie :
+Une partie de test en accéléré, un instantané par tour, comme le jeu la montre à la fin. En orange à points rouges, la Bobinite ; en vert pâle, les nuages de gaz ; en gris, les zones bombardées :
 
-<p align="center"><img src="assets/timelapse.gif" alt="Timelapse d'une partie à trois pays : de trois capitales au tour 0 jusqu'à la fin de la guerre" width="600"></p>
+<p align="center"><img src="assets/timelapse.gif" alt="Timelapse d'une partie à quatre pays : de quatre capitales au tour 0 jusqu'à l'hégémonie du pays jaune au tour 38" width="600"></p>
 
 <p align="center">
   <img src="assets/partie-telephone.png" alt="Vue d'un joueur sur téléphone : la carte et les actions du tour" width="260">
