@@ -75,7 +75,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 3-5 (Contre-attaque) :** Une attaque ratée peut coûter à l'attaquant une de ses provinces voisines : 5 % des cas. Une province enclavée ne contre-attaque jamais.
 
-**Règle 3-6 (Berserk) :** Après le tour 10, une attaque gagnée peut devenir Berserk : l'attaquant prend 2 à 4 provinces de plus le long de son territoire (3 à 6 à partir du tour 50).
+**Règle 3-6 (Berserk) :** Après le tour 10, une attaque gagnée peut devenir Berserk : l'attaquant prend 2 à 4 provinces de plus le long de son territoire (3 à 6 à partir du tour 50). Il ne prend ni capitale, ni province avec une infrastructure.
 
 **Règle 3-7 :** Chacun ferme la roue sur son écran. Le joueur dont c'est le tour fait avancer la partie en validant.
 
@@ -85,7 +85,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 4-1 :** Une province coupée de sa capitale devient une enclave.
 
-**Règle 4-2 :** Au bout de 3 tours de son propriétaire, toute l'enclave tombe d'un coup. Elle est partagée entre les pays et les rebelles (de n'importe quel pays) qui l'ont coupée : chaque province va au plus proche, et en cas d'égalité à celui qui touche le plus l'enclave. Les provinces que personne n'atteint redeviennent blanches.
+**Règle 4-2 :** Au bout de 3 tours de son propriétaire, toute l'enclave tombe d'un coup. Elle est partagée entre les pays et les rebelles (de n'importe quel pays) qui l'ont coupée : chaque province va au plus proche, et en cas d'égalité à celui qui touche le plus l'enclave. Les provinces que personne n'atteint redeviennent blanches. Une infrastructure sur l'enclave est détruite, ou gardée dans 30 % des cas par le pays qui prend la province (voir 2-5).
 
 **Règle 4-3 :** On ne peut pas construire sur une enclave. Une capitale perdue peut en revanche être replacée sur n'importe quelle province du pays, même enclavée.
 
@@ -130,7 +130,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 7-2 bis (Mode chaos) :** Option de l'hôte dans le salon. L'horloge des règles part du tour 15 : dès le tour 1, BLITZ, Berserk, révolutions et Palais du Soucieux sont actifs, la bombe tombe au tour 1, les dons de bombes suivent (tour 4, 7…) et la guerre tardive arrive au tour 15.
 
-**Règle 7-3 (Conférence de Poli) :** Une fois par pays et par partie, quand le plus grand pays a au moins 2 fois plus de provinces que le deuxième depuis 2 tours d'affilée, il y a 30 % de chances à chaque tour que les nations se réunissent. Elles se partagent 30 % de son territoire, le plus éloigné de sa capitale (ou de son ancienne capitale s'il l'a perdue). Dans l'ordre des tours, chaque nation choisit une de ces provinces qui touche son territoire relié à sa capitale (une enclave ne permet de rien prendre), puis la suivante, et ainsi de suite jusqu'à ce que plus personne ne puisse choisir. Les rebelles ne reçoivent rien, les pays qui ont un pacte avec le pays partagé non plus, et la partie attend la fin du partage. Les provinces que personne ne peut prendre redeviennent des terres libres, et le pays partagé ne peut pas s'étendre pendant 3 tours (celui de la conférence et les 2 suivants), comme après un exode.
+**Règle 7-3 (Conférence de Poli) :** Une fois par pays et par partie, quand le plus grand pays a au moins 2 fois plus de provinces que le deuxième depuis 2 tours d'affilée, il y a 30 % de chances à chaque tour que les nations se réunissent. Elles se partagent 30 % de son territoire, le plus éloigné de sa capitale (ou de son ancienne capitale s'il l'a perdue). Dans l'ordre des tours, chaque nation choisit une de ces provinces qui touche son territoire relié à sa capitale (une enclave ne permet de rien prendre), puis la suivante, et ainsi de suite jusqu'à ce que plus personne ne puisse choisir. Les rebelles ne reçoivent rien, les pays qui ont un pacte avec le pays partagé non plus, et la partie attend la fin du partage : on ne répond à une proposition de pacte qu'après. L'hôte peut passer une nation absente : elle ne choisit plus jusqu'à la fin de cette conférence. Les provinces que personne ne peut prendre redeviennent des terres libres, et le pays partagé ne peut pas s'étendre pendant 3 tours (celui de la conférence et les 2 suivants), comme après un exode.
 
 ## 8. Lois sur l'ère nucléaire
 
