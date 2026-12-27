@@ -8,7 +8,7 @@ La version rapide de la guerre de territoires, jouée sur téléphone sur une ca
 
 **Règle 1-2 :** À chaque tour, chaque pays dispose de 2 *points de moral* (le Moral des Troupes), ou d'un seul s'il commence son tour sans capitale.
 
-**Règle 1-3 :** S'étendre coûte 1 point de moral, une seule fois par tour. Un dé de 1 à 6 donne le nombre de provinces blanches voisines à prendre.
+**Règle 1-3 :** S'étendre coûte 1 point de moral, une seule fois par tour. Un dé de 1 à 6 donne le nombre de provinces blanches voisines à prendre. On peut s'arrêter avant (bouton ✋) et continuer son tour : les provinces restantes sont perdues. Pareil pour un Berserk ou une Occupation.
 
 **Règle 1-4 :** Capturer coûte 1 point de moral et lance un combat contre une province ennemie voisine.
 
@@ -96,7 +96,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 **Règle 5-2 :** Celui qui prend une capitale gagne le bonus de score (voir 10-2) et +1 PR pendant 2 tours.
 
 **Règle 5-3 :** Quand une capitale tombe, une roue décide de la suite :
-- **Occupation (3 chances sur 9, +1 pour chaque chute déjà subie par cette capitale, 6 sur 9 au plus ; toujours 3 contre les rebelles) :** l'occupant exige 10 % du territoire du vaincu et choisit lui-même les provinces sur le front : celles du vaincu qui touchent son territoire, les plus proches de la capitale tombée et des provinces déjà prises, le front avançant à chaque choix. Il doit les prendre avant toute autre action, et celles qu'il ne prend pas avant la fin de son tour sont perdues. S'il ne touche aucune province du vaincu (une bombe lancée de loin), c'est un **exode** : ces provinces redeviennent des terres libres, et le vaincu ne peut pas s'étendre ce tour-ci ni les 2 suivants.
+- **Occupation (3 chances sur 9, +1 pour chaque chute déjà subie par cette capitale, 6 sur 9 au plus ; toujours 3 contre les rebelles) :** l'occupant exige 10 % du territoire du vaincu et choisit lui-même les provinces sur le front : celles du vaincu qui touchent son territoire, les plus proches de la capitale tombée et des provinces déjà prises, le front avançant à chaque choix. Il doit les prendre avant toute autre action, et s'il s'arrête avant (bouton ✋ ou fin du tour), celles qui restent sont perdues. S'il ne touche aucune province du vaincu (une bombe lancée de loin), c'est un **exode** : ces provinces redeviennent des terres libres, et le vaincu ne peut pas s'étendre ce tour-ci ni les 2 suivants.
 - **Le pays ne se rend pas ! (les autres parts de la roue) :** la capitale est seulement détruite, et le pays doit la replacer.
 
 **Règle 5-4 :** Au premier tour après la chute de sa capitale, un pays en replace une gratuitement, sans perdre d'action.
@@ -174,7 +174,7 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 10-2 :** Le score : 2 points par province tenue à la fin, + sa moyenne de provinces sur toute la partie, un bonus par capitale ennemie détruite (par les armes ou par une bombe), par pays qui a capitulé devant lui, et s'il est encore debout, et un malus par pacte trahi. Le bonus vaut 5 % du nombre de provinces de la carte, le malus 3 % : 5 et 3 points sur la carte standard (102 provinces), 16 et 9 sur la grande (312). Le plus grand empire de la partie (le plus de provinces tenues à un moment) reçoit un titre, sans points.
 
-**Règle 10-3 (Palmarès) :** En fin de partie, des distinctions récompensent le meilleur de chaque catégorie (tous les ex aequo). Personne ne l'a fait : elle n'est pas donnée. Chacune a son nom, à découvrir en jeu. Le pays qui a le plus de distinctions sérieuses entre au 🏛 Panthéon et gagne le bonus de score.
+**Règle 10-3 (Palmarès) :** En fin de partie, des distinctions récompensent le meilleur de chaque catégorie. Une distinction n'a qu'un seul gagnant : en cas d'égalité, c'est le premier à être arrivé à ce score, puis celui qui a le plus de provinces à la fin, puis le premier dans l'ordre de jeu. Personne ne l'a fait : elle n'est pas donnée. Chacune a son nom, à découvrir en jeu. Le pays qui a le plus de distinctions sérieuses entre au 🏛 Panthéon et gagne le bonus de score (à égalité : le plus de provinces à la fin).
 
 **Les 25 distinctions sérieuses**
 
