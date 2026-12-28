@@ -1,6 +1,6 @@
 # Règles de la guerre de territoires : Blitz (Édition du 28 Décembre 2026)
 
-La version rapide de la guerre de territoires, jouée sur téléphone sur la carte d'un continent : l'Europe, l'Afrique, les Amériques, l'Asie ou le Moyen-Orient, ou sur celle de la Lorraine. L'hôte (le PC) fait tourner la partie et arbitre, il ne joue pas.
+La version rapide de la guerre de territoires, jouée sur téléphone sur la carte d'un continent : l'Europe, l'Afrique, les Amériques, l'Asie ou le Moyen-Orient, ou sur celle de la Lorraine ou de la Meurthe-et-Moselle. L'hôte (le PC) fait tourner la partie et arbitre, il ne joue pas.
 
 ## 1. Lois primitives
 
@@ -18,7 +18,7 @@ La version rapide de la guerre de territoires, jouée sur téléphone sur la car
 
 **Règle 1-6 :** Certaines provinces ne sont reliées que par la mer (Manche, Baltique…). Sur la carte, elles s'affichent en bleu. Une expansion par la mer réussit une fois sur deux, et un débarquement raté consomme quand même le choix.
 
-**Règle 1-6 bis (Lorraine) :** Chaque province est une ville avec les communes autour. Pas de mer : les bateaux passent par la Moselle, la Meurthe, la Meuse, la Sarre et le canal de la Marne au Rhin. Tout ce qui vaut pour la mer vaut pour ces rivières.
+**Règle 1-6 bis (Lorraine et Meurthe-et-Moselle) :** Chaque province est une ville avec les communes autour. Pas de mer et pas de port : on s'étend et on attaque seulement par la terre, et la Marcolite n'arrive pas d'elle-même.
 
 **Règle 1-7 (Exil) :** Un pays emmuré (plus rien à attaquer ni à prendre) peut, à la place de tout son tour, s'exiler par la mer sur n'importe quelle terre libre de la carte. Ça réussit une fois sur deux. La province gagnée est une colonie : elle ne compte jamais comme une enclave et le pays peut s'étendre à partir d'elle.
 
