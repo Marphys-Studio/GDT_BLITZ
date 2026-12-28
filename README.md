@@ -2,7 +2,7 @@
 
 # GDT Blitz
 
-**La guerre de territoires en version rapide, jouée entre amis sur la carte d'un continent : Europe, Afrique, Amériques, Asie ou Moyen-Orient.**
+**La guerre de territoires en version rapide, jouée entre amis sur la carte d'un continent : Europe, Afrique, Amériques, Asie ou Moyen-Orient, ou sur celle de la Lorraine.**
 
 GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys Studio. Un PC sert de table de jeu : il affiche la carte et arbitre la partie, sans jouer. Chaque joueur prend son téléphone, scanne un QR code et dirige son pays depuis le navigateur. Il n'y a rien à installer.
 
@@ -12,7 +12,7 @@ GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys St
 
 1. L'hôte ouvre un salon et choisit la taille de la carte : simple (environ 100 provinces) ou détaillée (environ 300).
 2. Les joueurs rejoignent avec le QR code, le lien ou le code du salon, choisissent leur nom de pays, leur couleur et leur avatar.
-3. Les joueurs votent pour le continent ; une égalité se joue à la roulette. Puis une roue tire l'ordre de passage. Chacun fonde sa capitale sur une province libre.
+3. Les joueurs votent pour la carte ; une égalité se joue à la roulette. Puis une roue tire l'ordre de passage. Chacun fonde sa capitale sur une province libre.
 4. À chaque tour, on dépense ses points de moral pour s'étendre, attaquer, bâtir ou soigner, jusqu'à la victoire.
 
 Une partie de test en accéléré, un instantané par tour, comme le jeu la montre à la fin. En orange à points rouges, la Bobinite ; en vert pâle, les nuages de gaz ; en gris, les zones bombardées :
@@ -71,5 +71,6 @@ Le code source du jeu n'est pas public. Ce dépôt présente le jeu et ses règl
 ## Crédits
 
 - Régions de la carte : © EuroGeographics pour les limites administratives, d'après Eurostat GISCO (NUTS 1 à 3).
+- Communes de Lorraine : IGN, via geo.api.gouv.fr ; ses rivières : BD Topage, Sandre. Licence Ouverte.
 - Provinces d'Afrique, des Amériques, d'Asie, du Moyen-Orient, d'Ukraine, de Biélorussie, de Moldavie, de Bosnie-Herzégovine et du Kosovo, et fond de carte : Natural Earth, domaine public.
 - Jeu et visuels : Marphys Studio. Tous droits réservés.

@@ -1,10 +1,10 @@
 # Règles de la guerre de territoires : Blitz (Édition du 28 Décembre 2026)
 
-La version rapide de la guerre de territoires, jouée sur téléphone sur la carte d'un continent : l'Europe, l'Afrique, les Amériques, l'Asie ou le Moyen-Orient. L'hôte (le PC) fait tourner la partie et arbitre, il ne joue pas.
+La version rapide de la guerre de territoires, jouée sur téléphone sur la carte d'un continent : l'Europe, l'Afrique, les Amériques, l'Asie ou le Moyen-Orient, ou sur celle de la Lorraine. L'hôte (le PC) fait tourner la partie et arbitre, il ne joue pas.
 
 ## 1. Lois primitives
 
-**Règle 1-0 (Choix de la carte) :** L'hôte choisit la taille, simple (environ 100 provinces) ou détaillée (environ 300), puis lance. Les joueurs votent pour le continent sur leur téléphone. Le plus de voix l'emporte. En cas d'égalité, ou si personne ne vote, une roulette tire la carte. On peut changer son vote jusqu'au dernier votant, et l'hôte peut clore le vote sans attendre les absents.
+**Règle 1-0 (Choix de la carte) :** L'hôte choisit la taille, simple (environ 100 provinces) ou détaillée (environ 300), puis lance. Les joueurs votent pour la carte sur leur téléphone. Le plus de voix l'emporte. En cas d'égalité, ou si personne ne vote, une roulette tire la carte. On peut changer son vote jusqu'au dernier votant, et l'hôte peut clore le vote sans attendre les absents.
 
 **Règle 1-1 :** Au tour 0, une roue tire l'ordre de passage. Chaque joueur, à son tour, fonde sa capitale sur une province libre, avec confirmation. C'est définitif.
 
@@ -17,6 +17,8 @@ La version rapide de la guerre de territoires, jouée sur téléphone sur la car
 **Règle 1-5 :** On ne s'étend et on n'attaque qu'à partir du bloc de provinces relié à sa capitale. Sans capitale, ni expansion, ni infrastructure, et on attaque à partir de son plus grand bloc de provinces.
 
 **Règle 1-6 :** Certaines provinces ne sont reliées que par la mer (Manche, Baltique…). Sur la carte, elles s'affichent en bleu. Une expansion par la mer réussit une fois sur deux, et un débarquement raté consomme quand même le choix.
+
+**Règle 1-6 bis (Lorraine) :** Chaque province est une ville avec les communes autour. Pas de mer : les bateaux passent par la Moselle, la Meurthe, la Meuse, la Sarre et le canal de la Marne au Rhin. Tout ce qui vaut pour la mer vaut pour ces rivières.
 
 **Règle 1-7 (Exil) :** Un pays emmuré (plus rien à attaquer ni à prendre) peut, à la place de tout son tour, s'exiler par la mer sur n'importe quelle terre libre de la carte. Ça réussit une fois sur deux. La province gagnée est une colonie : elle ne compte jamais comme une enclave et le pays peut s'étendre à partir d'elle.
 
@@ -264,7 +266,7 @@ Une partie a une maladie au plus, la Bobinite ou la Marcolite, tirée au sort (u
 
 **Règle 11-7 :** À partir du tour 8, elle peut arriver par bateau dans un pays qui a un port (une province reliée par la mer) : 5 % de chances à chaque tour, une seule fois par partie.
 
-**Règle 11-8 (Fièvre) :** Le dé d'expansion du pays malade perd 1, puis 2 à partir du 3e tour de maladie. Il donne toujours au moins 1 province. Dans le grand froid (capitale en Scandinavie, en Islande, en Écosse, en Estonie ou en Lettonie ; en Alaska, dans le nord du Canada ou en Patagonie ; dans le nord de la Chine ou en Mongolie ; dans le nord du Kazakhstan), il ne perd jamais plus de 1. Il n'y a pas de grand froid en Afrique.
+**Règle 11-8 (Fièvre) :** Le dé d'expansion du pays malade perd 1, puis 2 à partir du 3e tour de maladie. Il donne toujours au moins 1 province. Dans le grand froid (capitale en Scandinavie, en Islande, en Écosse, en Estonie ou en Lettonie ; en Alaska, dans le nord du Canada ou en Patagonie ; dans le nord de la Chine ou en Mongolie ; dans le nord du Kazakhstan ; dans les Hautes-Vosges), il ne perd jamais plus de 1. Il n'y a pas de grand froid en Afrique.
 
 **Règle 11-9 (Ports fermés) :** Un pays malade ne peut ni s'étendre, ni attaquer, ni s'exiler par la mer. On peut toujours l'attaquer par la mer. S'il n'a plus aucune terre libre à prendre ni aucun pays à attaquer par la mer, la maladie lui donne à la place −1 à la roue sur ses attaques.
 
