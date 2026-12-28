@@ -1,8 +1,10 @@
-# Règles de la guerre de territoires : Blitz (Édition du 26 Décembre 2026)
+# Règles de la guerre de territoires : Blitz (Édition du 28 Décembre 2026)
 
-La version rapide de la guerre de territoires, jouée sur téléphone sur une carte de l'Europe. L'hôte (le PC) fait tourner la partie et arbitre, il ne joue pas.
+La version rapide de la guerre de territoires, jouée sur téléphone sur la carte d'un continent : l'Europe, l'Afrique, les Amériques, l'Asie ou le Moyen-Orient. L'hôte (le PC) fait tourner la partie et arbitre, il ne joue pas.
 
 ## 1. Lois primitives
+
+**Règle 1-0 (Choix de la carte) :** L'hôte choisit la taille, simple (environ 100 provinces) ou détaillée (environ 300), puis lance. Les joueurs votent pour le continent sur leur téléphone. Le plus de voix l'emporte. En cas d'égalité, ou si personne ne vote, une roulette tire la carte. On peut changer son vote jusqu'au dernier votant, et l'hôte peut clore le vote sans attendre les absents.
 
 **Règle 1-1 :** Au tour 0, une roue tire l'ordre de passage. Chaque joueur, à son tour, fonde sa capitale sur une province libre, avec confirmation. C'est définitif.
 
@@ -262,7 +264,7 @@ Une partie a une maladie au plus, la Bobinite ou la Marcolite, tirée au sort (u
 
 **Règle 11-7 :** À partir du tour 8, elle peut arriver par bateau dans un pays qui a un port (une province reliée par la mer) : 5 % de chances à chaque tour, une seule fois par partie.
 
-**Règle 11-8 (Fièvre) :** Le dé d'expansion du pays malade perd 1, puis 2 à partir du 3e tour de maladie. Il donne toujours au moins 1 province. Dans le grand froid (capitale en Scandinavie, en Islande, en Écosse, en Estonie, en Lettonie ou juste à côté), il ne perd jamais plus de 1.
+**Règle 11-8 (Fièvre) :** Le dé d'expansion du pays malade perd 1, puis 2 à partir du 3e tour de maladie. Il donne toujours au moins 1 province. Dans le grand froid (capitale en Scandinavie, en Islande, en Écosse, en Estonie ou en Lettonie ; en Alaska, dans le nord du Canada ou en Patagonie ; dans le nord de la Chine ou en Mongolie ; dans le nord du Kazakhstan), il ne perd jamais plus de 1. Il n'y a pas de grand froid en Afrique.
 
 **Règle 11-9 (Ports fermés) :** Un pays malade ne peut ni s'étendre, ni attaquer, ni s'exiler par la mer. On peut toujours l'attaquer par la mer. S'il n'a plus aucune terre libre à prendre ni aucun pays à attaquer par la mer, la maladie lui donne à la place −1 à la roue sur ses attaques.
 
