@@ -6,7 +6,7 @@
 
 GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys Studio. Un PC sert de table de jeu : il affiche la carte et arbitre la partie, sans jouer. Chaque joueur prend son téléphone, scanne un QR code et dirige son pays depuis le navigateur. Il n'y a rien à installer.
 
-<p align="center"><img src="assets/partie-hote.png" alt="Écran de l'hôte en pleine partie : la carte de l'Europe partagée entre quatre pays, des provinces malades, un nuage de gaz, la liste des joueurs et la régie" width="800"></p>
+<p align="center"><img src="assets/partie-hote.png" alt="Écran de l'hôte en pleine partie : la carte de l'Asie partagée entre quatre pays, des provinces malades, un nuage de gaz, la liste des joueurs et la régie" width="800"></p>
 
 ## Une partie
 
@@ -17,14 +17,28 @@ GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys St
 
 Une partie de test en accéléré, un instantané par tour, comme le jeu la montre à la fin. En orange à points rouges, la Bobinite ; en vert pâle, les nuages de gaz ; en gris, les zones bombardées :
 
-<p align="center"><img src="assets/timelapse.gif" alt="Timelapse d'une partie à quatre pays : de quatre capitales au tour 0 jusqu'à l'hégémonie du pays jaune au tour 38" width="600"></p>
+<p align="center"><img src="assets/timelapse.gif" alt="Timelapse d'une partie à quatre pays en Afrique : de quatre capitales au premier tour jusqu'à un continent ravagé par la Bobinite au tour 42" width="600"></p>
 
 <p align="center">
-  <img src="assets/partie-telephone.png" alt="Vue d'un joueur sur téléphone : la carte et les actions du tour" width="260">
+  <img src="assets/partie-telephone.png" alt="Vue d'un joueur sur téléphone : la carte de la Lorraine, ses rivières et les actions du tour" width="260">
   &nbsp;
   <img src="assets/points-roulette.png" alt="Points roulette : les points et les bonus de chaque pays, avant de choisir une cible" width="260">
   &nbsp;
-  <img src="assets/evenement.png" alt="La Bobinite se déclare : l'annonce avec son image, et les provinces malades en orange sur la carte" width="260">
+  <img src="assets/evenement.png" alt="La Bobinite se déclare en Afrique : l'annonce avec son image, et les provinces malades en orange sur la carte" width="260">
+</p>
+
+## Six cartes
+
+Chaque carte existe en deux tailles, simple ou détaillée. En Lorraine, une province est une ville avec les communes autour, et les bateaux passent par les rivières.
+
+<p align="center"><img src="assets/cartes.png" alt="Les six cartes en cours de partie : Europe, Afrique, Amériques, Asie, Moyen-Orient et Lorraine" width="800"></p>
+
+Les joueurs votent sur leur téléphone. En cas d'égalité, la roulette décide :
+
+<p align="center">
+  <img src="assets/vote.png" alt="Le vote de la carte sur téléphone : deux voix pour la Lorraine, une pour l'Asie" width="260">
+  &nbsp;
+  <img src="assets/roulette-carte.png" alt="Égalité entre l'Asie et la Lorraine : la roulette choisit l'Asie" width="260">
 </p>
 
 ## Ce qu'on y trouve
@@ -45,20 +59,20 @@ Une partie de test en accéléré, un instantané par tour, comme le jeu la mont
 - **Un classement général** : victoires, points et records de toutes les parties, avec un pseudo protégé par un code.
 - **Des conseils aux nouveaux joueurs**, affichés une seule fois, au moment où ils servent.
 
-<p align="center"><img src="assets/salon.png" alt="Le salon avant la partie : la carte détaillée, le code du salon, le QR code et le mode chaos" width="800"></p>
+<p align="center"><img src="assets/salon.png" alt="Le salon avant la partie : le code du salon, le QR code, la taille de la carte et le mode chaos" width="800"></p>
 
-<p align="center"><img src="assets/heatmap.png" alt="Carte de fin de partie : du jaune au noir, le nombre de fois où chaque province a changé de mains" width="600"></p>
+<p align="center"><img src="assets/heatmap.png" alt="Carte de fin de partie au Moyen-Orient : du jaune au noir, le nombre de fois où chaque province a changé de mains" width="600"></p>
 
 ## Comment gagner
 
-La guerre peut finir de quatre façons. Quand aucun pays ne gagne d'un coup, les points décident : provinces tenues à la fin, moyenne sur la partie, capitales détruites, capitulations reçues, survie, et le Panthéon pour le pays le plus décoré. Les cartes ci-dessous sont des exemples reconstitués à partir d'une partie de test.
+La guerre peut finir de quatre façons. Quand aucun pays ne gagne d'un coup, les points décident : provinces tenues à la fin, moyenne sur la partie, capitales détruites, capitulations reçues, survie, et le Panthéon pour le pays le plus décoré. Les cartes ci-dessous sont des exemples reconstitués à partir de parties de test.
 
 | | |
 |:---:|:---:|
 | **Hégémonie** : un pays tient 60 % des provinces habitables. | **Décimation** : tous les autres pays sont tombés. |
-| <img src="assets/fin-hegemony.png" alt="Fin par hégémonie : un pays rouge couvre l'essentiel de l'Europe" width="400"> | <img src="assets/fin-decimation.png" alt="Fin par décimation : toute la carte est rouge" width="400"> |
+| <img src="assets/fin-hegemony.png" alt="Fin par hégémonie : un pays vert couvre l'essentiel de l'Afrique" width="400"> | <img src="assets/fin-decimation.png" alt="Fin par décimation : en Asie, un seul pays est encore debout, en rouge" width="400"> |
 | **Armistice** : l'hôte arrête la guerre, ou toutes les nations signent la paix au Palais du Soucieux. Les points décident. | **Anéantissement** : plus aucun pays debout, la guerre nucléaire a tout rasé. Les points décident. |
-| <img src="assets/fin-armistice.png" alt="Fin par armistice : trois pays se partagent encore la carte" width="400"> | <img src="assets/fin-annihilation.png" alt="Fin par anéantissement : des zones nucléaires grises et des terres vides" width="400"> |
+| <img src="assets/fin-armistice.png" alt="Fin par armistice : quatre pays se partagent encore le Moyen-Orient" width="400"> | <img src="assets/fin-annihilation.png" alt="Fin par anéantissement : la Lorraine vide, avec des zones nucléaires grises" width="400"> |
 
 ## Les règles
 
