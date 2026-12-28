@@ -36,7 +36,7 @@ Chaque carte existe en deux tailles, simple ou détaillée. En Lorraine, une pro
 Les joueurs votent sur leur téléphone. En cas d'égalité, la roulette décide :
 
 <p align="center">
-  <img src="assets/vote.png" alt="Le vote de la carte sur téléphone : deux voix pour la Lorraine, une pour l'Asie" width="260">
+  <img src="assets/vote.png" alt="Le vote de la carte sur téléphone : un aperçu de chacune des six cartes, deux voix pour la Lorraine, une pour l'Asie" width="260">
   &nbsp;
   <img src="assets/roulette-carte.png" alt="Égalité entre l'Asie et la Lorraine : la roulette choisit l'Asie" width="260">
 </p>
