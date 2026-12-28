@@ -59,7 +59,7 @@ Les joueurs votent sur leur téléphone. En cas d'égalité, la roulette décide
 - **Un classement général** : victoires, points et records de toutes les parties, avec un pseudo protégé par un code.
 - **Des conseils aux nouveaux joueurs**, affichés une seule fois, au moment où ils servent.
 
-<p align="center"><img src="assets/salon.png" alt="Le salon avant la partie : une partie de bots se joue toute seule avec un conseil en bas de l'écran, à côté du code du salon, du QR code, de la taille de la carte et du mode chaos" width="800"></p>
+<p align="center"><img src="assets/salon.png" alt="Le salon avant la partie : une partie de bots se joue toute seule avec un conseil en notification, à côté du code du salon, du QR code, de la taille de la carte et du mode chaos" width="800"></p>
 
 <p align="center"><img src="assets/heatmap.png" alt="Carte de fin de partie au Moyen-Orient : du jaune au noir, le nombre de fois où chaque province a changé de mains" width="600"></p>
 
