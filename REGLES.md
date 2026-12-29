@@ -1,10 +1,10 @@
-# Règles de la guerre de territoires : Blitz (Édition du 28 Décembre 2026)
+# Règles de la guerre de territoires : Blitz (Édition du 29 Décembre 2026)
 
-La version rapide de la guerre de territoires, jouée sur téléphone sur la carte d'un continent : l'Europe, l'Afrique, les Amériques, l'Asie ou le Moyen-Orient, ou sur celle de la Lorraine ou de la Meurthe-et-Moselle. L'hôte (le PC) fait tourner la partie et arbitre, il ne joue pas.
+La version rapide de la guerre de territoires, jouée sur téléphone sur la carte d'un continent : l'Europe, l'Afrique, les Amériques, l'Asie, le Moyen-Orient, la Russie ou l'Océanie, sur celle de la Lorraine ou de la Meurthe-et-Moselle, ou sur une carte du monde entier. L'hôte (le PC) fait tourner la partie et arbitre, il ne joue pas.
 
 ## 1. Lois primitives
 
-**Règle 1-0 (Choix de la carte) :** L'hôte choisit la taille, simple (environ 100 provinces) ou détaillée (environ 300), puis lance. Les joueurs votent pour la carte sur leur téléphone. Le plus de voix l'emporte. En cas d'égalité, ou si personne ne vote, une roulette tire la carte. On peut changer son vote jusqu'au dernier votant, et l'hôte peut clore le vote sans attendre les absents.
+**Règle 1-0 (Choix de la carte) :** L'hôte choisit la taille, petite (environ 100 provinces) ou grande (environ 300), puis lance. Il peut aussi choisir une carte du monde (chapitre 12) : il n'y a alors pas de vote. Sinon, les joueurs votent pour la carte sur leur téléphone. Le plus de voix l'emporte. En cas d'égalité, ou si personne ne vote, une roulette tire la carte. On peut changer son vote jusqu'au dernier votant, et l'hôte peut clore le vote sans attendre les absents.
 
 **Règle 1-1 :** Au tour 0, une roue tire l'ordre de passage. Chaque joueur, à son tour, fonde sa capitale sur une province libre, avec confirmation. C'est définitif.
 
@@ -21,6 +21,8 @@ La version rapide de la guerre de territoires, jouée sur téléphone sur la car
 **Règle 1-6 bis (Lorraine et Meurthe-et-Moselle) :** Chaque province est une ville avec les communes autour. Pas de mer et pas de port : on s'étend et on attaque seulement par la terre, et la Marcolite n'arrive pas d'elle-même.
 
 **Règle 1-7 (Exil) :** Un pays emmuré (plus rien à attaquer ni à prendre) peut, à la place de tout son tour, s'exiler par la mer sur n'importe quelle terre libre de la carte. Ça réussit une fois sur deux. La province gagnée est une colonie : elle ne compte jamais comme une enclave et le pays peut s'étendre à partir d'elle.
+
+**Règle 1-8 (Partie en plusieurs fois) :** L'hôte peut enregistrer la partie à tout moment et la reprendre un autre jour, même des mois plus tard et après d'autres parties. Elle reprend exactement où elle en était à l'enregistrement. Chacun retrouve son pays : tout de suite avec le même téléphone ou un pseudo protégé par un code, sinon en le demandant à l'hôte.
 
 ## 2. Lois sur les infrastructures militaires
 
@@ -172,7 +174,8 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 10-1 :** La guerre se termine de l'une de ces façons :
 - **Victoire par hégémonie :** un pays tient 60 % des provinces habitables.
-- **Victoire par décimation :** il ne reste qu'un pays debout (un pays tombé ne revient jamais).
+- **Victoire par décimation :** il ne reste qu'un pays debout. Un pays tombé ne revient jamais, sauf par bateau sur une carte du monde (règle 12-8).
+- **Victoire par les continents :** sur une carte du monde seulement (règle 12-10).
 - **Armistice :** l'hôte met fin à la guerre, les nations votent l'armistice au Palais du Soucieux. Les points décident.
 - **Anéantissement :** plus aucun pays debout, et les points décident.
 
@@ -264,7 +267,7 @@ Une partie a une maladie au plus, la Bobinite ou la Marcolite, tirée au sort (u
 
 **La Marcolite** touche un pays entier.
 
-**Règle 11-7 :** À partir du tour 8, elle peut arriver par bateau dans un pays qui a un port (une province reliée par la mer) : 5 % de chances à chaque tour, une seule fois par partie.
+**Règle 11-7 :** À partir du tour 8, elle peut arriver par bateau dans un pays qui a un port (une province reliée par la mer ; sur une carte du monde, un vrai port) : 5 % de chances à chaque tour, une seule fois par partie.
 
 **Règle 11-8 (Fièvre) :** Le dé d'expansion du pays malade perd 1, puis 2 à partir du 3e tour de maladie. Il donne toujours au moins 1 province. Dans le grand froid (capitale en Scandinavie, en Islande, en Écosse, en Estonie ou en Lettonie ; en Alaska, dans le nord du Canada ou en Patagonie ; dans le nord de la Chine ou en Mongolie ; dans le nord du Kazakhstan ; dans les Hautes-Vosges), il ne perd jamais plus de 1. Il n'y a pas de grand froid en Afrique.
 
@@ -273,3 +276,34 @@ Une partie a une maladie au plus, la Bobinite ou la Marcolite, tirée au sort (u
 **Règle 11-10 (Commerce) :** À chaque tour, un pays malade a 30 % de chances de la passer à chaque pays avec qui il a un pacte.
 
 **Règle 11-11 (Quarantaine) :** Un pays malade qui ne joue pas pendant 2 de ses tours d'affilée (il touche seulement « Fin du tour ») est guéri, et protégé pendant 5 tours. Il peut quand même écrire dans le Lore et répondre aux pactes.
+
+## 12. Lois sur les cartes du monde
+
+Elles ne valent que sur GDT OG (environ 2 500 provinces) et GDT XXL (environ 7 000). Tout le reste des règles s'applique aussi.
+
+**Règle 12-1 (Continents) :** Le monde a 7 continents : Amérique du Nord, Amérique du Sud, Europe, Afrique, Moyen-Orient et Asie centrale, Asie de l'Est, Océanie.
+
+**Règle 12-2 (Expansion) :** Le dé va de 1 à 12, et chaque toucher prend 2 provinces : celle qu'on touche et une terre libre voisine. S'il n'y a pas de terre libre à côté, on n'en prend qu'une. Avec un dé impair, le dernier toucher n'en prend qu'une.
+
+**Règle 12-3 (Infrastructures) :** La limite est de 3 infrastructures par continent, au lieu de 3 en tout.
+
+**Règle 12-4 (Ports) :** Un port se construit sur une province côtière sans infrastructure. Il prend la place d'une infrastructure dans le tour et suit les mêmes conditions. La limite est de 2 ports par continent, comptés à part des infrastructures. Un morceau de pays qui a un port n'est jamais une enclave. Un port pris est détruit.
+
+**Règle 12-5 (Bateaux) :** Pour 1 point de moral, un port envoie un bateau vers n'importe quelle côte de la même mer, libre ou ennemie. Un port n'a qu'un seul bateau en mer à la fois. On ne construit pas dans un tour où l'on envoie un bateau. Le trajet dure 1 à 4 tours selon la distance (environ 5 000 km par tour). Tout le monde voit le bateau et sa destination. Les petites traversées en bleu se font toujours sans port.
+
+**Règle 12-6 (Arrivée) :** Le bateau arrive au début du tour de son pays.
+- **Côte libre :** il prend la province.
+- **Côte ennemie :** il se bat avec le malus de débarquement (−1). S'il perd, le bateau est perdu.
+- **Côte d'un allié de pacte, irradiée ou sous le gaz :** il va sur la côte libre la plus proche. S'il n'y en a pas, il est perdu.
+
+**Règle 12-7 (Comptoirs) :** Le premier débarquement réussi sur un continent où l'on n'a pas sa capitale fonde un comptoir, un seul par continent. Il donne +1 en défense, les provinces reliées à lui ne sont pas des enclaves, et on peut s'étendre, attaquer et construire autour. Un autre débarquement sur le même continent prend juste la province, qui n'est pas une enclave non plus. Un comptoir pris au combat devient une infrastructure du vainqueur, même au-delà de la limite. Les provinces qui en dépendaient deviennent une enclave. Quand la capitale tombe, on peut la replacer sur un comptoir.
+
+**Règle 12-8 (Retour) :** Le bateau d'un pays tombé continue sa route. S'il débarque, le pays revient en jeu avec cette province pour capitale. La partie ne peut pas finir par décimation ni anéantissement tant qu'un tel bateau est en mer. Un pays qui abandonne perd ses bateaux.
+
+**Règle 12-9 (Maître d'un continent) :** Le plus grand pays d'un continent, seul en tête et avec au moins 10 % de ses provinces, a +1 à la roue dans les combats sur ce continent.
+
+**Règle 12-10 (Victoire par les continents) :** Un pays qui reste maître de 4 continents pendant 2 tours gagne la guerre. Le Lore prévient tout le monde dès qu'un pays y arrive.
+
+**Règle 12-11 (Marcolite) :** Un pays malade ne peut envoyer aucun bateau, mais ceux qui sont déjà en mer arrivent.
+
+**Règle 12-12 (Grands partages) :** Une Occupation de plus de 12 provinces se fait d'un coup, au plus près de la capitale tombée. À la Conférence de Poli, chaque toucher prend plusieurs provinces voisines.

@@ -2,7 +2,7 @@
 
 # GDT Blitz
 
-**La guerre de territoires en version rapide, jouée entre amis sur la carte d'un continent : Europe, Afrique, Amériques, Asie ou Moyen-Orient, ou sur celle de la Lorraine ou de la Meurthe-et-Moselle.**
+**La guerre de territoires en version rapide, jouée entre amis sur la carte d'un continent, de la Russie, de la Lorraine, de la Meurthe-et-Moselle, ou du monde entier.**
 
 GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys Studio. Un PC sert de table de jeu : il affiche la carte et arbitre la partie, sans jouer. Chaque joueur prend son téléphone, scanne un QR code et dirige son pays depuis le navigateur. Il n'y a rien à installer.
 
@@ -10,10 +10,11 @@ GDT Blitz est un jeu de stratégie multijoueur de 2 à 6 joueurs, par Marphys St
 
 ## Une partie
 
-1. L'hôte ouvre un salon et choisit la taille de la carte : simple (environ 100 provinces) ou détaillée (environ 300).
+1. L'hôte ouvre un salon et choisit la taille de la carte : petite (environ 100 provinces), grande (environ 300), ou le monde entier.
 2. Les joueurs rejoignent avec le QR code, le lien ou le code du salon, choisissent leur nom de pays, leur couleur et leur avatar.
-3. Les joueurs votent pour la carte ; une égalité se joue à la roulette. Puis une roue tire l'ordre de passage. Chacun fonde sa capitale sur une province libre.
+3. Les joueurs votent pour la carte, sauf sur le monde entier ; une égalité se joue à la roulette. Puis une roue tire l'ordre de passage. Chacun fonde sa capitale sur une province libre.
 4. À chaque tour, on dépense ses points de moral pour s'étendre, attaquer, bâtir ou soigner, jusqu'à la victoire.
+5. Pas fini ce soir ? L'hôte enregistre la partie et la reprend un autre jour.
 
 Une partie de test en accéléré, un instantané par tour, comme le jeu la montre à la fin. En orange à points rouges, la Bobinite ; en vert pâle, les nuages de gaz ; en gris, les zones bombardées :
 
@@ -27,19 +28,31 @@ Une partie de test en accéléré, un instantané par tour, comme le jeu la mont
   <img src="assets/evenement.png" alt="La Bobinite se déclare en Afrique : l'annonce avec son image, et les provinces malades en orange sur la carte" width="260">
 </p>
 
-## Sept cartes
+## Neuf cartes, et le monde entier
 
-Chaque carte existe en deux tailles, simple ou détaillée. En Lorraine et en Meurthe-et-Moselle, une province est une ville avec les communes autour, et tout se joue sur terre.
+Chaque carte existe en deux tailles, petite ou grande. En Lorraine et en Meurthe-et-Moselle, une province est une ville avec les communes autour, et tout se joue sur terre.
 
-<p align="center"><img src="assets/cartes.png" alt="Les sept cartes en cours de partie : Europe, Afrique, Amériques, Asie, Moyen-Orient, Lorraine et Meurthe-et-Moselle" width="800"></p>
+<p align="center"><img src="assets/cartes.png" alt="Les neuf cartes en cours de partie : Europe, Afrique, Amériques, Asie, Moyen-Orient, Russie, Océanie, Lorraine et Meurthe-et-Moselle" width="800"></p>
 
 Les joueurs votent sur leur téléphone. En cas d'égalité, la roulette décide :
 
 <p align="center">
-  <img src="assets/vote.png" alt="Le vote de la carte sur téléphone : un aperçu de chacune des sept cartes, deux voix pour la Lorraine, une pour l'Asie" width="260">
+  <img src="assets/vote.png" alt="Le vote de la carte sur téléphone : un aperçu de chacune des neuf cartes, deux voix pour la Lorraine, une pour la Russie" width="260">
   &nbsp;
-  <img src="assets/roulette-carte.png" alt="Égalité entre l'Asie et la Lorraine : la roulette choisit l'Asie" width="260">
+  <img src="assets/roulette-carte.png" alt="Égalité entre la Lorraine et la Russie : la roulette choisit la Russie" width="260">
 </p>
+
+### GDT OG et GDT XXL
+
+Deux cartes du monde entier, pour les très longues guerres : environ 2 500 provinces pour GDT OG, environ 7 000 pour GDT XXL. On y construit des ports, on envoie des bateaux qui mettent plusieurs tours à arriver, et on fonde des comptoirs sur les autres continents. Le plus grand pays d'un continent y combat mieux, et celui qui en mène quatre pendant deux tours gagne la guerre.
+
+<p align="center"><img src="assets/monde.png" alt="La carte GDT XXL sur l'écran de l'hôte : cinq pays, un par continent, et les trajets de leurs bateaux en pointillés" width="800"></p>
+
+## Une partie en plusieurs soirées
+
+L'hôte peut enregistrer une partie, en jouer d'autres, puis la reprendre des mois plus tard, exactement où elle en était. Chacun retrouve son pays, même s'il a changé de téléphone.
+
+<p align="center"><img src="assets/parties-enregistrees.png" alt="L'écran titre du PC, avec deux parties enregistrées : GDT XXL au tour 14 et Lorraine au tour 12, à reprendre ou à supprimer" width="480"></p>
 
 ## Ce qu'on y trouve
 
@@ -65,7 +78,7 @@ Les joueurs votent sur leur téléphone. En cas d'égalité, la roulette décide
 
 ## Comment gagner
 
-La guerre peut finir de quatre façons. Quand aucun pays ne gagne d'un coup, les points décident : provinces tenues à la fin, moyenne sur la partie, capitales détruites, capitulations reçues, survie, et le Panthéon pour le pays le plus décoré. Les cartes ci-dessous sont des exemples reconstitués à partir de parties de test.
+La guerre peut finir de quatre façons, plus la victoire par les continents sur les cartes du monde. Quand aucun pays ne gagne d'un coup, les points décident : provinces tenues à la fin, moyenne sur la partie, capitales détruites, capitulations reçues, survie, et le Panthéon pour le pays le plus décoré. Les cartes ci-dessous sont des exemples reconstitués à partir de parties de test.
 
 | | |
 |:---:|:---:|
@@ -86,5 +99,5 @@ Le code source du jeu n'est pas public. Ce dépôt présente le jeu et ses règl
 
 - Régions de la carte : © EuroGeographics pour les limites administratives, d'après Eurostat GISCO (NUTS 1 à 3).
 - Communes de Lorraine : IGN, via geo.api.gouv.fr, Licence Ouverte.
-- Provinces d'Afrique, des Amériques, d'Asie, du Moyen-Orient, d'Ukraine, de Biélorussie, de Moldavie, de Bosnie-Herzégovine et du Kosovo, et fond de carte : Natural Earth, domaine public.
+- Provinces d'Afrique, des Amériques, d'Asie, du Moyen-Orient, de Russie, d'Océanie, d'Ukraine, de Biélorussie, de Moldavie, de Bosnie-Herzégovine et du Kosovo, et fond de carte : Natural Earth, domaine public.
 - Jeu et visuels : Marphys Studio. Tous droits réservés.
