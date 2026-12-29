@@ -40,6 +40,8 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 
 **Règle 2-6 :** Une infrastructure posée sur une capitale prise est toujours détruite avec elle.
 
+**Règle 2-7 (Détruire) :** Un pays peut détruire une de ses infrastructures, ou un de ses ports, pour en construire une autre ailleurs, à un prochain tour. Détruire coûte autant que construire et suit les mêmes conditions (règle 2-2, et jamais pendant une Crise Diplomatique), même sur une enclave.
+
 ## 3. Lois concernant les combats et roulettes
 
 **Règle 3-1 :** Chaque combat est une roulette, avec une part par point de roulette (PR) de chaque camp. Le détail des points s'affiche sous la roue.
@@ -282,13 +284,19 @@ Elles ne valent que sur GDT OG (environ 2 500 provinces) et GDT XXL (environ 7 0
 
 **Règle 12-1 (Continents) :** Le monde a 7 continents : Amérique du Nord, Amérique du Sud, Europe, Afrique, Moyen-Orient et Asie centrale, Asie de l'Est, Océanie.
 
-**Règle 12-2 (Expansion) :** Le dé va de 1 à 12, et chaque toucher prend 2 provinces : celle qu'on touche et une terre libre voisine. S'il n'y a pas de terre libre à côté, on n'en prend qu'une. Avec un dé impair, le dernier toucher n'en prend qu'une.
+**Règle 12-2 (Expansion) :** Le dé va de 1 à 12, et chaque toucher prend 2 provinces : celle qu'on touche et une terre libre voisine. Le téléphone montre les deux avant de les prendre : on touche une seconde fois pour valider. S'il n'y a pas de terre libre à côté, on n'en prend qu'une. Avec un dé impair, le dernier toucher n'en prend qu'une.
 
 **Règle 12-3 (Infrastructures) :** La limite est de 3 infrastructures par continent, au lieu de 3 en tout.
 
+**Règle 12-3 bis (Navigation) :** Un pays doit apprendre à naviguer avant de construire son premier port. Au début de chaque tour, il gagne 1 point de recherche, et 1 de plus par infrastructure active (3 au plus, et seulement s'il tient sa capitale). À 20 points, il sait naviguer pour toujours. Une infrastructure perdue ou démolie ne retire aucun point. Prendre au combat la capitale d'un pays qui sait naviguer l'apprend d'un coup ; une bombe ne vole rien. En mode chaos, tout le monde sait naviguer dès le départ.
+
 **Règle 12-4 (Ports) :** Un port se construit sur une province côtière sans infrastructure. Il prend la place d'une infrastructure dans le tour et suit les mêmes conditions. La limite est de 2 ports par continent, comptés à part des infrastructures. Un morceau de pays qui a un port n'est jamais une enclave. Un port pris est détruit.
 
-**Règle 12-5 (Bateaux) :** Pour 1 point de moral, un port envoie un bateau vers n'importe quelle côte de la même mer, libre ou ennemie. Un port n'a qu'un seul bateau en mer à la fois. On ne construit pas dans un tour où l'on envoie un bateau. Le trajet dure 1 à 4 tours selon la distance (environ 5 000 km par tour). Tout le monde voit le bateau et sa destination. Les petites traversées en bleu se font toujours sans port.
+**Règle 12-5 (Bateaux) :** Pour 1 point de moral, un port envoie un bateau vers une côte libre ou ennemie de la même mer (règle 12-5 bis). Un port n'a qu'un seul bateau en mer à la fois. On ne construit pas dans un tour où l'on envoie un bateau. Le trajet dure 1 à 4 tours selon la distance (environ 5 000 km par tour). Tout le monde voit le bateau, mais seul son pays connaît sa destination. Les petites traversées en bleu se font toujours sans port.
+
+**Règle 12-5 bis (Mers) :** Un port ouvre seulement les mers que sa province touche. Il y en a cinq : l'Atlantique (avec la mer du Nord, la Baltique et les Caraïbes), la Méditerranée (avec la mer Noire), l'océan Indien (avec la mer Rouge et le golfe Persique), le Pacifique (avec les mers d'Asie) et l'Arctique. Près d'un détroit ou d'un isthme (Gibraltar, Suez, Panama…), une province touche deux mers.
+
+**Règle 12-5 ter (Naufrages) :** À l'arrivée, un bateau peut avoir fait naufrage : 15 % de risque par tour de trajet. Chaque port en plus du premier retire 5 % (20 % au plus), et chaque autre bateau du pays en mer vers le même continent retire 10 %. Il reste toujours au moins 5 % de risque. Le téléphone montre le risque avant l'envoi.
 
 **Règle 12-6 (Arrivée) :** Le bateau arrive au début du tour de son pays.
 - **Côte libre :** il prend la province.
@@ -306,3 +314,11 @@ Elles ne valent que sur GDT OG (environ 2 500 provinces) et GDT XXL (environ 7 0
 **Règle 12-11 (Marcolite) :** Un pays malade ne peut envoyer aucun bateau, mais ceux qui sont déjà en mer arrivent.
 
 **Règle 12-12 (Grands partages) :** Une Occupation de plus de 12 provinces se fait d'un coup, au plus près de la capitale tombée. À la Conférence de Poli, chaque toucher prend plusieurs provinces voisines.
+
+**Règle 12-13 (Tout est plus grand) :** Les pays mettent plus longtemps à remplir le monde, donc les numéros de tour des autres chapitres sont multipliés par 2 sur GDT OG et par 3 sur GDT XXL : BLITZ, bombes, révolutions, maladies, Palais du Soucieux, guerre tardive. L'escalade est ralentie d'autant. En mode chaos, rien n'est ralenti. De plus :
+
+- **Conférence de Poli :** le plus grand pays doit aussi tenir au moins 5 % des provinces habitables de la carte.
+- **Capitulation :** possible sous 20 provinces, au lieu de 10.
+- **Révolution :** le nombre de provinces perdues est doublé.
+- **Bombe :** elle touche 11 voisines, au lieu de 5.
+- **Bobinite :** elle commence dans 6 provinces.
