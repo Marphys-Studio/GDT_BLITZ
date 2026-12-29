@@ -78,11 +78,11 @@ L'hôte peut enregistrer une partie, en jouer d'autres, puis la reprendre des mo
 
 ## Comment gagner
 
-La guerre peut finir de quatre façons, plus la victoire par les continents sur les cartes du monde. Quand aucun pays ne gagne d'un coup, les points décident : provinces tenues à la fin, moyenne sur la partie, capitales détruites, capitulations reçues, survie, et le Panthéon pour le pays le plus décoré. Les cartes ci-dessous sont des exemples reconstitués à partir de parties de test.
+La guerre peut finir de quatre façons. Quand aucun pays ne gagne d'un coup, les points décident : provinces tenues à la fin, moyenne sur la partie, capitales détruites, capitulations reçues, survie, et le Panthéon pour le pays le plus décoré. Les cartes ci-dessous sont des exemples reconstitués à partir de parties de test.
 
 | | |
 |:---:|:---:|
-| **Hégémonie** : un pays tient 60 % des provinces habitables. | **Décimation** : tous les autres pays sont tombés. |
+| **Hégémonie** : un pays tient 60 % des provinces habitables, ou mène quatre continents sur une carte du monde. | **Décimation** : tous les autres pays sont tombés. |
 | <img src="assets/fin-hegemony.png" alt="Fin par hégémonie : un pays vert couvre l'essentiel de l'Afrique" width="400"> | <img src="assets/fin-decimation.png" alt="Fin par décimation : en Asie, un seul pays est encore debout, en rouge" width="400"> |
 | **Armistice** : l'hôte arrête la guerre, ou toutes les nations signent la paix au Palais du Soucieux. Les points décident. | **Anéantissement** : plus aucun pays debout, la guerre nucléaire a tout rasé. Les points décident. |
 | <img src="assets/fin-armistice.png" alt="Fin par armistice : quatre pays se partagent encore le Moyen-Orient" width="400"> | <img src="assets/fin-annihilation.png" alt="Fin par anéantissement : la Lorraine vide, avec des zones nucléaires grises" width="400"> |

@@ -173,9 +173,8 @@ Les infrastructures militaires renforcent l'armée autour d'elles.
 ## 10. Lois sur la fin de partie
 
 **Règle 10-1 :** La guerre se termine de l'une de ces façons :
-- **Victoire par hégémonie :** un pays tient 60 % des provinces habitables.
+- **Victoire par hégémonie :** un pays tient 60 % des provinces habitables. Sur une carte du monde, mener 4 continents compte aussi (règle 12-10).
 - **Victoire par décimation :** il ne reste qu'un pays debout. Un pays tombé ne revient jamais, sauf par bateau sur une carte du monde (règle 12-8).
-- **Victoire par les continents :** sur une carte du monde seulement (règle 12-10).
 - **Armistice :** l'hôte met fin à la guerre, les nations votent l'armistice au Palais du Soucieux. Les points décident.
 - **Anéantissement :** plus aucun pays debout, et les points décident.
 
@@ -302,7 +301,7 @@ Elles ne valent que sur GDT OG (environ 2 500 provinces) et GDT XXL (environ 7 0
 
 **Règle 12-9 (Maître d'un continent) :** Le plus grand pays d'un continent, seul en tête et avec au moins 10 % de ses provinces, a +1 à la roue dans les combats sur ce continent.
 
-**Règle 12-10 (Victoire par les continents) :** Un pays qui reste maître de 4 continents pendant 2 tours gagne la guerre. Le Lore prévient tout le monde dès qu'un pays y arrive.
+**Règle 12-10 (Hégémonie sur les continents) :** Un pays qui reste maître de 4 continents pendant 2 tours gagne la guerre par hégémonie. Le Lore prévient tout le monde dès qu'un pays y arrive.
 
 **Règle 12-11 (Marcolite) :** Un pays malade ne peut envoyer aucun bateau, mais ceux qui sont déjà en mer arrivent.
 
