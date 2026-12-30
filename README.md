@@ -48,9 +48,11 @@ Deux cartes du monde entier, pour les très longues guerres : environ 2 500 prov
 
 <p align="center"><img src="assets/monde.png" alt="La carte GDT XXL sur l'écran de l'hôte : cinq pays, un par continent, et leurs bateaux en route, sans leur destination" width="800"></p>
 
+<p align="center"><img src="assets/port.png" alt="Sur téléphone, un pays rouge en Espagne et au Maroc : une ancre pour le port, un carré pour la capitale, un losange pour l'infrastructure" width="260"></p>
+
 ## Une partie en plusieurs soirées
 
-L'hôte peut enregistrer une partie, en jouer d'autres, puis la reprendre des mois plus tard, exactement où elle en était. Chacun retrouve son pays, même s'il a changé de téléphone.
+L'hôte peut enregistrer une partie, en jouer d'autres, puis la reprendre des mois plus tard, exactement où elle en était. Chacun retrouve son pays, même s'il a changé de téléphone. Et si la page de l'hôte se ferme par erreur, l'écran titre propose de reprendre la partie en cours.
 
 <p align="center"><img src="assets/parties-enregistrees.png" alt="L'écran titre du PC, avec deux parties enregistrées : GDT XXL au tour 14 et Lorraine au tour 12, à reprendre ou à supprimer" width="480"></p>
 
