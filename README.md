@@ -48,7 +48,7 @@ Deux cartes du monde entier, pour les très longues guerres : environ 2 500 prov
 
 <p align="center"><img src="assets/monde.png" alt="La carte GDT XXL sur l'écran de l'hôte : cinq pays, un par continent, et leurs bateaux en route, sans leur destination" width="800"></p>
 
-<p align="center"><img src="assets/port.png" alt="Sur téléphone, un pays rouge en Espagne et au Maroc : une ancre pour le port, un carré pour la capitale, un losange pour l'infrastructure" width="260"></p>
+<p align="center"><img src="assets/port.png" alt="Sur téléphone, un pays rouge en Espagne et au Maroc s'étend : les provinces à prendre vont deux par deux, séparées par une frontière grise. Une ancre marque le port, un carré la capitale, un petit carré le comptoir et un losange l'infrastructure" width="260"></p>
 
 ## Une partie en plusieurs soirées
 

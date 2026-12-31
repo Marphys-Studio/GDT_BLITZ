@@ -10,7 +10,7 @@ La version rapide de la guerre de territoires, jouée sur téléphone sur la car
 
 **Règle 1-2 :** À chaque tour, chaque pays dispose de 2 *points de moral* (le Moral des Troupes), ou d'un seul s'il commence son tour sans capitale.
 
-**Règle 1-3 :** S'étendre coûte 1 point de moral, une seule fois par tour. Un dé de 1 à 6 donne le nombre de provinces blanches voisines à prendre. On peut s'arrêter avant (bouton ✋) et continuer son tour : les provinces restantes sont perdues. Pareil pour un Berserk ou une Occupation.
+**Règle 1-3 :** S'étendre coûte 1 point de moral, une seule fois par tour. Un dé de 1 à 6 donne le nombre de provinces blanches voisines à prendre. On peut s'arrêter avant (bouton ✋) et continuer son tour : les provinces restantes sont perdues. Tant qu'on n'a rien pris, on peut annuler (bouton ↩) : le moral est rendu et on peut faire autre chose, mais le dé reste le même si on s'étend plus tard dans le tour. S'arrêter marche aussi pour un Berserk ou une Occupation.
 
 **Règle 1-4 :** Capturer coûte 1 point de moral et lance un combat contre une province ennemie voisine.
 
@@ -284,7 +284,7 @@ Elles ne valent que sur GDT OG (environ 2 500 provinces) et GDT XXL (environ 7 0
 
 **Règle 12-1 (Continents) :** Le monde a 7 continents : Amérique du Nord, Amérique du Sud, Europe, Afrique, Moyen-Orient et Asie centrale, Asie de l'Est, Océanie.
 
-**Règle 12-2 (Expansion) :** Le dé va de 1 à 12, et chaque toucher prend 2 provinces : celle qu'on touche et une terre libre voisine. Le téléphone montre les deux avant de les prendre : on touche une seconde fois pour valider. S'il n'y a pas de terre libre à côté, on n'en prend qu'une. Avec un dé impair, le dernier toucher n'en prend qu'une.
+**Règle 12-2 (Expansion) :** Le dé va de 1 à 12, et chaque toucher prend 2 provinces : celle qu'on touche et une terre libre voisine. Sur le téléphone, la frontière est grise entre les deux provinces qui vont ensemble : toucher l'une prend les deux. S'il n'y a pas de terre libre à côté, on n'en prend qu'une. Avec un dé impair, le dernier toucher n'en prend qu'une.
 
 **Règle 12-3 (Infrastructures) :** La limite est de 3 infrastructures par continent, au lieu de 3 en tout.
 
@@ -303,7 +303,7 @@ Elles ne valent que sur GDT OG (environ 2 500 provinces) et GDT XXL (environ 7 0
 - **Côte ennemie :** il se bat avec le malus de débarquement (−1). S'il perd, le bateau est perdu.
 - **Côte d'un allié de pacte, irradiée ou sous le gaz :** il va sur la côte libre la plus proche. S'il n'y en a pas, il est perdu.
 
-**Règle 12-7 (Comptoirs) :** Le premier débarquement réussi sur un continent où l'on n'a pas sa capitale fonde un comptoir, un seul par continent. Il donne +1 en défense, les provinces reliées à lui ne sont pas des enclaves, et on peut s'étendre, attaquer et construire autour. Un autre débarquement sur le même continent prend juste la province, qui n'est pas une enclave non plus. Un comptoir pris au combat devient une infrastructure du vainqueur, même au-delà de la limite. Les provinces qui en dépendaient deviennent une enclave. Quand la capitale tombe, on peut la replacer sur un comptoir.
+**Règle 12-7 (Comptoirs) :** Le premier débarquement réussi sur un continent où l'on n'a pas sa capitale fonde un comptoir, un seul par continent. Sur la carte, c'est un petit carré à la couleur du pays. Il donne +1 en défense, les provinces reliées à lui ne sont pas des enclaves, et on peut s'étendre, attaquer et construire autour. Un autre débarquement sur le même continent prend juste la province, qui n'est pas une enclave non plus. Un comptoir pris au combat devient une infrastructure du vainqueur, même au-delà de la limite. Les provinces qui en dépendaient deviennent une enclave. Quand la capitale tombe, on peut la replacer sur un comptoir.
 
 **Règle 12-8 (Retour) :** Le bateau d'un pays tombé continue sa route. S'il débarque, le pays revient en jeu avec cette province pour capitale. La partie ne peut pas finir par décimation ni anéantissement tant qu'un tel bateau est en mer. Un pays qui abandonne perd ses bateaux.
 
