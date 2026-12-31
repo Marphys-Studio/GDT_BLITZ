@@ -44,11 +44,11 @@ Les joueurs votent sur leur téléphone. En cas d'égalité, la roulette décide
 
 ### GDT OG et GDT XXL
 
-Deux cartes du monde entier, pour les très longues guerres : environ 2 500 provinces pour GDT OG, environ 7 000 pour GDT XXL. On y apprend d'abord la navigation, puis on construit des ports, chacun ouvert sur ses propres mers. Les bateaux mettent plusieurs tours à arriver, peuvent faire naufrage, et leur destination reste secrète. Ceux qui débarquent fondent des comptoirs sur les autres continents. Le plus grand pays d'un continent y combat mieux, et celui qui en mène quatre pendant deux tours gagne la guerre.
+Deux cartes du monde entier, pour les très longues guerres : environ 2 500 provinces pour GDT OG, environ 5 000 pour GDT XXL. On y apprend d'abord la navigation, puis on construit des ports, chacun ouvert sur ses propres mers. Les bateaux mettent plusieurs tours à arriver, peuvent faire naufrage, et leur destination reste secrète. Ceux qui débarquent fondent des comptoirs sur les autres continents. Le plus grand pays d'un continent y combat mieux, et celui qui en mène quatre pendant deux tours gagne la guerre.
 
 <p align="center"><img src="assets/monde.png" alt="La carte GDT XXL sur l'écran de l'hôte : cinq pays, un par continent, et leurs bateaux en route, sans leur destination" width="800"></p>
 
-<p align="center"><img src="assets/port.png" alt="Sur téléphone, un pays rouge en Espagne et au Maroc s'étend : les provinces à prendre vont deux par deux, séparées par une frontière grise. Une ancre marque le port, un carré la capitale, un petit carré le comptoir et un losange l'infrastructure" width="260"></p>
+<p align="center"><img src="assets/port.png" alt="Sur téléphone, un pays rouge au Portugal et en Espagne s'étend : les provinces à prendre vont deux par deux, séparées par une frontière grise. Une ancre marque le port, un carré la capitale, un petit carré le comptoir et un losange l'infrastructure" width="260"></p>
 
 ## Une partie en plusieurs soirées
 

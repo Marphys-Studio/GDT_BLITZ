@@ -280,7 +280,7 @@ Une partie a une maladie au plus, la Bobinite ou la Marcolite, tirée au sort (u
 
 ## 12. Lois sur les cartes du monde
 
-Elles ne valent que sur GDT OG (environ 2 500 provinces) et GDT XXL (environ 7 000). Tout le reste des règles s'applique aussi.
+Elles ne valent que sur GDT OG (environ 2 500 provinces) et GDT XXL (environ 5 000). Tout le reste des règles s'applique aussi.
 
 **Règle 12-1 (Continents) :** Le monde a 7 continents : Amérique du Nord, Amérique du Sud, Europe, Afrique, Moyen-Orient et Asie centrale, Asie de l'Est, Océanie.
 
